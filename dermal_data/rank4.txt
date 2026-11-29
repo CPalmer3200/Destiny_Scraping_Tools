@@ -64,3 +64,7 @@ Wet-adhesive hyaluronic acid-based composite hydrogels with immunomodulatory and
 Electrospun dual-functional ZnO and antibiotic-loaded polyesteramide nanofibers for enhanced antibacterial activity and acute wound healing.|https://dx.doi.org/10.1016/j.ijpharm.2026.127709
 Smart pH-Switchable Nanozyme-Hydrogel Platform with Phycocyanin-Stabilized Mn-Doped Prussian Blue for Synergistic Photothermal-Multienzyme Cascade Therapy of Infected Wounds.|https://dx.doi.org/10.1021/acsami.6c19672
 Quadrabiogel: A Bioactive κ-carrageenan Hydrogel Film for Sustained Ciprofloxacin Delivery and Antibacterial Wound Healing Against Staphylococcus aureus - In Silico and In Vitro Studies.|https://dx.doi.org/10.1007/s12010-026-06002-3
+Development of an antimicrobial hyaluronic acid-based hydrogel functionalised with tannic acid for the prevention of chronic wound infection.|https://dx.doi.org/10.1016/j.bbiosy.2026.100155
+Cellulose discs from nuisance Cladophora sp. loaded with Plantago lanceolata extract: characterization and in vitro evaluation as potential antibacterial and antioxidant wound dressings.|https://dx.doi.org/10.1080/09205063.2026.2770654
+Injectable Self-Healing Carboxymethyl Chitosan/Oxidized Alginate Hydrogel for Sustained Chlorogenic Acid Release and Enhanced Antibacterial Activity.|https://dx.doi.org/10.1021/acsabm.6c02189
+Differential spatial distribution of EGCG@ZIF-8 within nanofibers enables programmed release for infected wound healing.|https://dx.doi.org/10.1039/d6ra06531g

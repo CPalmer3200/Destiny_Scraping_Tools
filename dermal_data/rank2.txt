@@ -53,3 +53,6 @@ Multimodal Deep Feature Optimization and Hybrid Machine Learning for Diabetic Fo
 Clinical positioning and translational readiness of gel-based dressings for diabetic foot ulcers: a phenotype-oriented narrative review.|https://dx.doi.org/10.3389/fendo.2026.1982794
 Severe Diabetic Foot Ulcer Complicated by Watershed Cerebral Infarction and Multiorgan Failure in Uncontrolled Type 2 Diabetes Mellitus: A Case Report.|https://dx.doi.org/10.1002/ccr3.74016
 Heterogeneity in major amputation risk among patients with WIfI (wound, ischemia, foot infection) Stage 4 diabetic foot ulcers.|https://dx.doi.org/10.1186/s12893-026-04178-3
+Recent developments in niosomal drug delivery for effective wound healing.|https://dx.doi.org/10.34172/bi.33564
+Fibroblast Senescence-Associated States in Diabetic Foot Ulcer Non-Healing: A Dual-Loop Framework Linking Cellular Maintenance to Inflammatory-Matrix Dysfunction.|https://dx.doi.org/10.1111/wrr.70227
+An Engineered NIR-II-Activated Nanozyme with pH-Responsive Catalysis Enhances Carbapenem Efficacy Against Pseudomonas aeruginosa Biofilm Infections in Diabetic Wounds.|https://dx.doi.org/10.1021/acsami.6c16079
