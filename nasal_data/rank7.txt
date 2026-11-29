@@ -14,3 +14,7 @@ Ten-year surveillance of antimicrobial susceptibility patterns of Staphylococcus
 Antimicrobial Susceptibility Patterns of Wound Infections Among Patients at Thika Level 5 Hospital, Kenya.|https://dx.doi.org/10.1111/iwj.71129
 Comparative analysis of post-neurosurgical intracranial infections: distinct clinical-laboratory profile of coagulase-negative staphylococci versus other bacterial pathogens.|https://dx.doi.org/10.1007/s00423-026-04224-x
 Isolation and In Vitro Evaluation of Yeasts from Mare's Milk and Fermented Mare's Milk for Probiotic Potential.|https://dx.doi.org/10.3390/vetsci13111129
+Age-Specific, Calendar-Period, and Co-Detection Patterns in Throat-Swab Targeted Next-Generation Sequencing Reports from Children with Respiratory Tract Infections.|https://dx.doi.org/10.2147/IDR.S662348
+Responsive antibacterial armor-coated gelatin sponges for infected wound healing.|https://dx.doi.org/10.1016/j.bioactmat.2026.11.018
+Comparative Prospective Study of Surgical Site Infection in Emergency and Elective Open Abdominal Surgery.|https://dx.doi.org/10.7759/cureus.118740
+Barbed microneedle patch with programmable CO release for long-term and stage-specific therapy of chronic infected wounds.|https://dx.doi.org/10.1016/j.mtbio.2026.103818
