@@ -18,3 +18,7 @@ Age-Specific, Calendar-Period, and Co-Detection Patterns in Throat-Swab Targeted
 Responsive antibacterial armor-coated gelatin sponges for infected wound healing.|https://dx.doi.org/10.1016/j.bioactmat.2026.11.018
 Comparative Prospective Study of Surgical Site Infection in Emergency and Elective Open Abdominal Surgery.|https://dx.doi.org/10.7759/cureus.118740
 Barbed microneedle patch with programmable CO release for long-term and stage-specific therapy of chronic infected wounds.|https://dx.doi.org/10.1016/j.mtbio.2026.103818
+Green Synthesis of Al(2)O(3)/ZnO Nanocomposites Using Lagenaria siceraria Leaf Extract and Their Antibacterial Activity Against Clinical Nosocomial Bacterial Isolates.|https://dx.doi.org/10.1002/mbo3.70462
+The periprosthetic deadspace is not underdosed: Weight-adjusted cefuroxime provides prolonged target-site exposure in reverse total shoulder arthroplasty.|https://dx.doi.org/10.1016/j.jse.2026.11.055
+Staphylococcus aureus counters organic acid anion-mediated inhibition of peptidoglycan cross-linking through robust alanine racemase activity.|https://dx.doi.org/10.7554/eLife.95389
+Metagenomic sequencing analysis of respiratory pathogens in the Jiangsu region of China: a multicenter epidemiological study (2025).|https://dx.doi.org/10.1186/s12879-026-14352-w

@@ -4,3 +4,5 @@ Auditability of Perioperative Antibacterial Documentation at a Secondary Hospita
 Risk Factors and Management of Breast Lymphoedema After Breast-Conserving Treatment: A Scoping Review.|https://dx.doi.org/10.1016/j.clbc.2026.10.018
 Late-onset implant infections in prosthetic breast reconstruction: A retrospective case series.|https://dx.doi.org/10.1016/j.bjps.2026.11.015
 Increasing BMI Correlates Directly with Higher Complication Rate in Breast Reduction Surgery.|https://dx.doi.org/10.66224/wjps.16.2.69
+Impact of Preoperative Malnutrition on Complications After Autologous Breast Reconstruction.|https://dx.doi.org/10.1002/micr.70351
+Impact of Enhanced Recovery After Surgery Protocols on Outcomes Following Total Thyroidectomy in a Resource-Constrained Setting.|https://dx.doi.org/10.1002/hed.70565
