@@ -12,3 +12,4 @@ Safety, Bioactivity, and Application Potential of Chlorella vulgaris and Tetrade
 Plant-Derived Bioactive Compounds in Skin Cell Biology: Mechanisms of Barrier Repair, Photoaging Protection, and Microbiome Modulation.|https://dx.doi.org/10.3390/cells15222065
 Late-onset isolated cutaneous histoplasmosis after autologous stem cell transplant in high-risk kappa light-chain myeloma with del(17p13).|https://dx.doi.org/10.1093/skinhd/vzag136
 From Nature to Nanomedicine: Green Nanobased Innovations for Melanoma Therapy.|https://dx.doi.org/10.3390/pharmaceutics18111350
+Integration of a Defined Commensal Skin Microbiome on Fibroblast-Derived Matrix Human Skin Equivalents Reveals Acute Epidermal Responses While Preserving Barrier Integrity.|https://dx.doi.org/10.1111/exd.70405

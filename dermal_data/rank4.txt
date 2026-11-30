@@ -68,3 +68,9 @@ Development of an antimicrobial hyaluronic acid-based hydrogel functionalised wi
 Cellulose discs from nuisance Cladophora sp. loaded with Plantago lanceolata extract: characterization and in vitro evaluation as potential antibacterial and antioxidant wound dressings.|https://dx.doi.org/10.1080/09205063.2026.2770654
 Injectable Self-Healing Carboxymethyl Chitosan/Oxidized Alginate Hydrogel for Sustained Chlorogenic Acid Release and Enhanced Antibacterial Activity.|https://dx.doi.org/10.1021/acsabm.6c02189
 Differential spatial distribution of EGCG@ZIF-8 within nanofibers enables programmed release for infected wound healing.|https://dx.doi.org/10.1039/d6ra06531g
+Schiff base-engineered tannic acid/silver@oxidized alginate nanostructures embedded in waterborne polyurethane for multifunctional wound healing.|https://dx.doi.org/10.1016/j.bioadv.2026.215324
+Copper-doped arginine-derived carbon dot-integrated HA-CHO/GelMA hydrogel enhances osteogenic regeneration under staphylococcus aureus-challenged conditions.|https://dx.doi.org/10.1016/j.bioadv.2026.215339
+Carboxymethylated Poria cocos β-glucan/tannic acid microporous sponges for hemostasis, antimicrobial protection and macrophage immunomodulation.|https://dx.doi.org/10.1016/j.bioadv.2026.215329
+Multifunctional gelatin/oxidized chia mucilage/tannic acid hydrogel films embedded with green-synthesized silver nanoparticles: A potential antibacterial wound-dressing material.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155464
+Multi-functional effects of an adhesive chitosan-based metal-organic framework hydrogel composite in atopic dermatitis therapy: Antioxidant, immunomodulatory, and antibacterial activities.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155473
+Probiotic Exopolysaccharide Directed Synthesis of Zinc Oxide Nanoparticles for Smart Controlled-Release Hydrogel Dressings With Real Time Wound Surveillance.|https://dx.doi.org/10.1002/adhm.72035

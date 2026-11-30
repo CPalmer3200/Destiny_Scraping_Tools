@@ -56,3 +56,4 @@ Heterogeneity in major amputation risk among patients with WIfI (wound, ischemia
 Recent developments in niosomal drug delivery for effective wound healing.|https://dx.doi.org/10.34172/bi.33564
 Fibroblast Senescence-Associated States in Diabetic Foot Ulcer Non-Healing: A Dual-Loop Framework Linking Cellular Maintenance to Inflammatory-Matrix Dysfunction.|https://dx.doi.org/10.1111/wrr.70227
 An Engineered NIR-II-Activated Nanozyme with pH-Responsive Catalysis Enhances Carbapenem Efficacy Against Pseudomonas aeruginosa Biofilm Infections in Diabetic Wounds.|https://dx.doi.org/10.1021/acsami.6c16079
+Antibiotic-loaded PMMA bone cement promotes diabetic wound healing via induced membrane formation: a transcriptomic and mechanistic study.|https://dx.doi.org/10.1186/s12864-026-13318-1

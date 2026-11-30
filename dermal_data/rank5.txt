@@ -36,3 +36,7 @@ Corynebacterium striatum bacteremia associated with urinary tract obstruction an
 Discovery of novel triazole derivatives with potent and selective antifungal activity against Candida glabrata.|https://dx.doi.org/10.1016/j.ejmech.2026.119563
 Multifunctional biogel-integrated wireless e-bandage for smartphone-controlled diabetic wound management.|https://dx.doi.org/10.1186/s12951-026-05032-7
 Late-onset implant infections in prosthetic breast reconstruction: A retrospective case series.|https://dx.doi.org/10.1016/j.bjps.2026.11.015
+LEDs treatment to target biofilms and enhance healing: a dual-action approach to chronic wounds infections.|https://dx.doi.org/10.1016/j.jphotobiol.2026.113609
+Cubic liquid crystals as vehicles for epicutaneous patch testing - a promising alternative to petrolatum?|https://dx.doi.org/10.1016/j.ijpharm.2026.127726
+Defining cavitation dose in ultrasound-responsive therapy for skin biofilm and infected wound.|https://dx.doi.org/10.1016/j.ijpharm.2026.127733
+Protocol for multiplex smFISH on tape-stripped human skin using RNAscope and AI-guided segmentation and quantification.|https://dx.doi.org/10.1016/j.xpro.2026.105007
