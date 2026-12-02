@@ -57,3 +57,6 @@ Recent developments in niosomal drug delivery for effective wound healing.|https
 Fibroblast Senescence-Associated States in Diabetic Foot Ulcer Non-Healing: A Dual-Loop Framework Linking Cellular Maintenance to Inflammatory-Matrix Dysfunction.|https://dx.doi.org/10.1111/wrr.70227
 An Engineered NIR-II-Activated Nanozyme with pH-Responsive Catalysis Enhances Carbapenem Efficacy Against Pseudomonas aeruginosa Biofilm Infections in Diabetic Wounds.|https://dx.doi.org/10.1021/acsami.6c16079
 Antibiotic-loaded PMMA bone cement promotes diabetic wound healing via induced membrane formation: a transcriptomic and mechanistic study.|https://dx.doi.org/10.1186/s12864-026-13318-1
+Clinical application of antibiotic-loaded bone cement and vacuum sealing drainage in type 2 diabetic foot ulcers complicated with necrotizing fasciitis involving multidrug-resistant bacterial infections: a retrospective study.|https://dx.doi.org/10.3389/fendo.2026.1955677
+Clinical Characteristics and Outcomes for Patients With Diabetes-Related Osteomyelitis of the Apical (Distal) Phalanx of the Toe: A Retrospective Audit of 100 Consecutive Patients.|https://dx.doi.org/10.1002/jfa2.70242
+Fluoroquinolone de-prescribing and re-emergence of Pseudomonas aeruginosa in diabetic foot infections: a 25-year nationwide retrospective cohort study in US veterans.|https://dx.doi.org/10.1093/cid/ciag763

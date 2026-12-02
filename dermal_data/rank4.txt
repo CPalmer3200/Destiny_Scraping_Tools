@@ -74,3 +74,9 @@ Carboxymethylated Poria cocos β-glucan/tannic acid microporous sponges for hemo
 Multifunctional gelatin/oxidized chia mucilage/tannic acid hydrogel films embedded with green-synthesized silver nanoparticles: A potential antibacterial wound-dressing material.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155464
 Multi-functional effects of an adhesive chitosan-based metal-organic framework hydrogel composite in atopic dermatitis therapy: Antioxidant, immunomodulatory, and antibacterial activities.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155473
 Probiotic Exopolysaccharide Directed Synthesis of Zinc Oxide Nanoparticles for Smart Controlled-Release Hydrogel Dressings With Real Time Wound Surveillance.|https://dx.doi.org/10.1002/adhm.72035
+A Bioresorbable Electronic Patch for Real-Time Wound Temperature Mapping and On-Demand Photothermal Therapy.|https://dx.doi.org/10.1021/acsami.6c18431
+Acid-Responsive Hydrogel-Liposome Hybrid with Interface-Governed Drug Release for Synergistic Therapy of MRSA/Candida albicans Polymicrobial Wound Infections.|https://dx.doi.org/10.1021/acsami.6c14379
+Melittin: I'm Buzzing Your Way! An Emerging Therapeutic Candidate for Atopic Dermatitis.|https://dx.doi.org/10.1111/pde.70429
+Comparative agar-diffusion screening of the antimicrobial activity of new mucoadhesive formulations for oral use.|https://dx.doi.org/10.36740/WLek/242238
+Targeting the pathological continuum of bleeding, infection, and oxidative stress with a multifunctional silk fibroin hydrogel.|https://dx.doi.org/10.1016/j.mtbio.2026.103867
+Nutrient and spatial microenvironment shape the Staphylococcus aureus exometabolome.|https://dx.doi.org/10.1016/j.bioflm.2026.100412

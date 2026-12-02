@@ -40,3 +40,5 @@ LEDs treatment to target biofilms and enhance healing: a dual-action approach to
 Cubic liquid crystals as vehicles for epicutaneous patch testing - a promising alternative to petrolatum?|https://dx.doi.org/10.1016/j.ijpharm.2026.127726
 Defining cavitation dose in ultrasound-responsive therapy for skin biofilm and infected wound.|https://dx.doi.org/10.1016/j.ijpharm.2026.127733
 Protocol for multiplex smFISH on tape-stripped human skin using RNAscope and AI-guided segmentation and quantification.|https://dx.doi.org/10.1016/j.xpro.2026.105007
+Reproductive Tract Microbiota: Crosstalk With Distal Microbiomes, Temporal Dynamics, and Implications for Women's Health.|https://dx.doi.org/10.1111/aji.70359
+Selective eradication of Staphylococcus aureus with nitric oxide-releasing poly(glutamic acid).|https://dx.doi.org/10.1039/d6bm00811a
