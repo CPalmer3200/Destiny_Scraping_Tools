@@ -5,3 +5,6 @@ Molecular Diagnostic Surveillance, Antimicrobial Resistance, and Comorbidity Pro
 Surveillance of selected infectious agents in captive felids from Polish zoological gardens - preliminary study.|https://dx.doi.org/10.1007/s11259-026-11650-1
 Upper respiratory microbiome and host immune signatures associated with SARS-CoV-2 susceptibility and illness in a human challenge model.|https://dx.doi.org/10.64898/2026.11.16.26368138
 MRSA nasal PCR and skin and soft tissue infections: A retrospective study to determine negative and positive predictive values.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117779
+D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium.|https://dx.doi.org/10.1371/journal.ppat.1014332
+Is ciprofloxacin still reliable for otitis externa? A five-year retrospective cohort study from a tertiary ear, nose and throat emergency clinic.|https://dx.doi.org/10.1093/jacamr/dlag242
+Antibiotic resistance and pathogenicity of Staphylococcus aureus isolated from goats' nasal in the Mekong Delta, Vietnam.|https://dx.doi.org/10.5455/javar.2026.m1075
