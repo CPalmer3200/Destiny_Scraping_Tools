@@ -27,3 +27,10 @@ Antimicrobial Resistance Patterns in Clinical Isolates During Wartime: A Cross-S
 A Severe Necrotic Intertriginous Eruption in a Patient on Pembrolizumab for Advanced Melanoma.|https://dx.doi.org/10.7759/cureus.119158
 Establishing Efficacy of Patient-Reported Outcome Measures in Outcome Assessments of Two-Stage Revision for Chronic Periprosthetic Joint Infection after Hip Arthroplasty.|https://dx.doi.org/10.5371/hp.2026.38.4.339
 Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pediatric Acute Hematogenous Osteomyelitis?|https://dx.doi.org/10.1097/CORR.0000000000004045
+Programmed Metal-Ion Reconstruction of Small-Molecule Nanoassemblies for Thermoresponsive Hydrogel-Mediated Photothermal Antibacterial and Immunoregulatory Wound Repair.|https://dx.doi.org/10.1021/acsnano.6c17795
+Cross-Scale Discovery of Surface Ligand-Modified Nanoparticles via Combined Transfer-Cascade Machine Learning.|https://dx.doi.org/10.1021/jacs.6c12620
+Bilateral Septic Arthritis of the Hips in Two Children: Contrasting Presentations, Diagnostic Challenges, and Management.|https://dx.doi.org/10.7759/cureus.118951
+Wildlife-associated mecC-MRSA in European hedgehogs (Erinaceus europaeus) from northwestern Italy: implications for wildlife and one health surveillance in Italy.|https://dx.doi.org/10.3389/fvets.2026.1955063
+Biofilm-Associated Pyroptosis in Infection: Microbial Persistence, Immune Activation, and Tissue Pathology.|https://dx.doi.org/10.1111/apm.70300
+Detection profiles and co-detection patterns of respiratory pathogens in hospitalized patients with acute respiratory infections after the COVID-19 pandemic in Nantong, China.|https://dx.doi.org/10.1186/s12879-026-14610-x
+Microbiological Heterogeneity in Fingertip Infections: Patterns of Pathogen Co-occurrence Identified by Unsupervised Clustering.|https://dx.doi.org/10.1016/j.ijid.2026.109317

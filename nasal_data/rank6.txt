@@ -3,3 +3,4 @@ Preparation and Evaluation of a Combined Inactivated Vaccine Against Corynebacte
 Four Decades of MRSA in Serbia: Clonal Persistence, Replacement, Diversification and Antimicrobial Resistance, 1975-2019.|https://dx.doi.org/10.3390/antibiotics15111121
 Hybrid long-read sequencing reveals genomic homogeneity, blaZ copy-number variation, and phenotypic adaptation of the emerging Asian ST188 MSSA lineage from pediatric gut and vaginal colonization sites, Southern China.|https://dx.doi.org/10.1186/s12866-026-05579-3
 Immunoinformatics-based identification of a potential vaccine candidate against Staphylococcus aureus using pan-genome and epitope prediction approaches.|https://dx.doi.org/10.1093/biomethods/bpag065
+Defined Parabacteroides species enhance antibody-mediated immunity against bacterial and viral pathogens.|https://dx.doi.org/10.1128/mbio.02679-26
