@@ -34,3 +34,8 @@ Wildlife-associated mecC-MRSA in European hedgehogs (Erinaceus europaeus) from n
 Biofilm-Associated Pyroptosis in Infection: Microbial Persistence, Immune Activation, and Tissue Pathology.|https://dx.doi.org/10.1111/apm.70300
 Detection profiles and co-detection patterns of respiratory pathogens in hospitalized patients with acute respiratory infections after the COVID-19 pandemic in Nantong, China.|https://dx.doi.org/10.1186/s12879-026-14610-x
 Microbiological Heterogeneity in Fingertip Infections: Patterns of Pathogen Co-occurrence Identified by Unsupervised Clustering.|https://dx.doi.org/10.1016/j.ijid.2026.109317
+Hybrid antibacterial surfaces integrating functionalised lipids and thin-film surface acoustic waves.|https://dx.doi.org/10.1039/d6lc00656f
+Tracking Surgical Site Infections Caused by Staphylococcus aureus ST398 in an Orthopaedic Surgery Unit Using Whole-Genome Sequencing.|https://dx.doi.org/10.1080/22221751.2026.2774529
+Pulmonary Artery Mycotic Aneurysm Complicating Tricuspid Valve Endocarditis: A Silent Threat.|https://dx.doi.org/10.1016/j.jaccas.2026.111092
+Salivary Microbes and Serum Inflammatory Markers Among Patients With Oral Squamous Cell Carcinoma: A Cross-Sectional Study.|https://dx.doi.org/10.7759/cureus.118998
+Targeting the Biofilm-Inflammation Axis in Infected Burn Wounds with Chinese Herbal Medicines: Mechanisms and Translational Challenges.|https://dx.doi.org/10.2147/IDR.S652465
