@@ -5,3 +5,6 @@ A pilot study on the diagnostic value of serum parathyroid hormone in diabetic f
 Global, regional, and national type 1 diabetes burden: a systematic analysis of the Global Burden of Disease Study 2023.|https://dx.doi.org/10.1016/j.lanprc.2026.100210
 A bioresorbable antimicrobial matrix in hard-to-heal and complex wounds: a case series.|https://dx.doi.org/10.12968/jowc.2025.0566
 Outpatient Parenteral Antimicrobial Therapy (OPAT) for Treatment of Diabetic Foot Osteomyelitis: A Systematized Review and Meta-Analysis.|https://dx.doi.org/10.1177/19386400261504756
+Microbiological profile, antimicrobial resistance, and factors associated with ulcer severity in diabetic foot infections: a multicentre cross-sectional study from Khyber Pakhtunkhwa, Pakistan.|https://dx.doi.org/10.1186/s12879-026-14396-y
+Microbial profiles, resistance patterns, and clinical outcomes in diabetic foot ulcers: a prospective cohort study using the WIfI classification.|https://dx.doi.org/10.1186/s12879-026-14404-1
+Is Offloading Diabetes-Related Foot Ulceration a More Dynamic Practice Than we Think? A Retrospective Audit of High-Risk Foot Services in Australia.|https://dx.doi.org/10.1002/jfa2.70253

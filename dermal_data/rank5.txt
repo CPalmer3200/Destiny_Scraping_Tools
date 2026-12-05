@@ -3,3 +3,4 @@ nido-Carborane-Conjugated Modification Enhances Antimicrobial Peptide Performanc
 Triphala as an antimicrobial: a critical appraisal of the evidence from metabolites and mechanisms to clinical trials.|https://dx.doi.org/10.3389/fphar.2026.1994619
 Piezoelectric Interfacial Coupling Enables Sonodynamic Metabolic Collapse for Multimodal Acne Therapy via Microneedle Patches.|https://dx.doi.org/10.1002/smll.76987
 Nanomedicine-Based Photodynamic Therapy: Mechanistic Insights, Precision Targeting, and Clinical Translation.|https://dx.doi.org/10.2147/IJN.S640411
+Synergistic Antibacterial Activity of Iron Ions and Cysteine against Gram-Positive and Drug-Resistant Pathogens.|https://dx.doi.org/10.1021/acsabm.6c00081

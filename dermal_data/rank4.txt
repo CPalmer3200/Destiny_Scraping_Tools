@@ -4,3 +4,5 @@ Programmed Metal-Ion Reconstruction of Small-Molecule Nanoassemblies for Thermor
 Codelivery of Methicillin and a TLR-9 Agonist Promotes Bacterial Clearance and Establishes Reinfection Protection in a Model of Methicillin-Resistant Staphylococcus aureus Renal Infection.|https://dx.doi.org/10.1021/acsinfecdis.6c01001
 S-Nitrosoglutathione-Based Nitric Oxide-Releasing Polyamide 56 Coaxial Nanofibers with Antibacterial and Proangiogenic Activities for Diabetic Wound Healing.|https://dx.doi.org/10.2147/IJN.S652325
 Fabrication of Hydrogel Bioadhesive Based on Genipin-Crosslinked Carboxymethyl Chitosan, Gallic Acid-Conjugated Gelatin and Tea Polyphenols.|https://dx.doi.org/10.1002/mabi.70290
+Dual-Functional Quaternary Ammonium Nucleating Agents Balance Crystallization and Antibacterial Activity in Piezoelectric PLA Wound Dressings.|https://dx.doi.org/10.1021/acsami.6c18513
+Injectable Curcumin-Loaded Gellan Gum/Pea Protein Isolate Hydrogels Reinforced with Different Calcium Phosphate Phases: Physicochemical Properties, Drug Release, and Antibacterial Activity.|https://dx.doi.org/10.1021/acsomega.6c06695
