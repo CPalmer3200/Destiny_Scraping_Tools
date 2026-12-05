@@ -5,3 +5,4 @@ Hybrid long-read sequencing reveals genomic homogeneity, blaZ copy-number variat
 Immunoinformatics-based identification of a potential vaccine candidate against Staphylococcus aureus using pan-genome and epitope prediction approaches.|https://dx.doi.org/10.1093/biomethods/bpag065
 Defined Parabacteroides species enhance antibody-mediated immunity against bacterial and viral pathogens.|https://dx.doi.org/10.1128/mbio.02679-26
 Preoperative Nasal Irrigation with Chlorhexidine versus Saline and the Risk of Postoperative Meningitis after Endoscopic Endonasal Transsphenoidal Surgery: A Retrospective Cohort Study of 572 Patients.|https://dx.doi.org/10.1055/a-2884-9612
+Development and Characterization of Cellulose Acetate Propionate-Based In Situ Forming Gels Co-loaded with Levofloxacin and Mupirocin for Localized Periodontal Therapy.|https://dx.doi.org/10.1208/s12249-026-03610-4

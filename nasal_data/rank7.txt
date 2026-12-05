@@ -39,3 +39,12 @@ Tracking Surgical Site Infections Caused by Staphylococcus aureus ST398 in an Or
 Pulmonary Artery Mycotic Aneurysm Complicating Tricuspid Valve Endocarditis: A Silent Threat.|https://dx.doi.org/10.1016/j.jaccas.2026.111092
 Salivary Microbes and Serum Inflammatory Markers Among Patients With Oral Squamous Cell Carcinoma: A Cross-Sectional Study.|https://dx.doi.org/10.7759/cureus.118998
 Targeting the Biofilm-Inflammation Axis in Infected Burn Wounds with Chinese Herbal Medicines: Mechanisms and Translational Challenges.|https://dx.doi.org/10.2147/IDR.S652465
+Microbiological profile, antimicrobial resistance, and factors associated with ulcer severity in diabetic foot infections: a multicentre cross-sectional study from Khyber Pakhtunkhwa, Pakistan.|https://dx.doi.org/10.1186/s12879-026-14396-y
+Isolation, Genomic Characterization, and Cross-Serovar Lytic Activity of a Novel Kayfunavirus Phage against Salmonella Typhi, Paratyphi A, and Typhimurium.|https://dx.doi.org/10.1016/j.jgar.2026.11.016
+Clinical implications of antimicrobial resistance in armed conflicts.|https://dx.doi.org/10.1016/S1473-3099(26)00534-7
+Olive oil nanoemulsion promotes tissue repair and wound healing in Staphylococcus aureus-infected rat skin.|https://dx.doi.org/10.1016/j.tice.2026.104209
+Characterizing the role of Staphylococcus aureus 5-oxoproline metabolism and transport in skin infection.|https://dx.doi.org/10.1128/mbio.02582-26
+Risk Factors for Failure After Initial Surgical Treatment of Acute Native Knee Septic Arthritis: A Systematic Review and Meta-Analysis.|https://dx.doi.org/10.1093/ofid/ofag779
+Periprosthetic joint infection: from biofilm pathophysiology to precision management-a comprehensive clinical review.|https://dx.doi.org/10.3389/fcimb.2026.1980967
+Percutaneous mechanical aspiration for cardiac vegetations in a pregnant patient with infective endocarditis.|https://dx.doi.org/10.1002/pmf2.70496
+Covalently anchored layer-by-layer minocycline-loaded chitosan/alginate coating on titanium sustains minocycline release while preserving osteoblast compatibility.|https://dx.doi.org/10.3389/fbioe.2026.1974166
