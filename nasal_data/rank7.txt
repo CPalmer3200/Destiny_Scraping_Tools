@@ -48,3 +48,6 @@ Risk Factors for Failure After Initial Surgical Treatment of Acute Native Knee S
 Periprosthetic joint infection: from biofilm pathophysiology to precision management-a comprehensive clinical review.|https://dx.doi.org/10.3389/fcimb.2026.1980967
 Percutaneous mechanical aspiration for cardiac vegetations in a pregnant patient with infective endocarditis.|https://dx.doi.org/10.1002/pmf2.70496
 Covalently anchored layer-by-layer minocycline-loaded chitosan/alginate coating on titanium sustains minocycline release while preserving osteoblast compatibility.|https://dx.doi.org/10.3389/fbioe.2026.1974166
+Staged Infection Eradication and Monolateral Rail Bone Transport for a Methicillin-Resistant Staphylococcus aureus-Infected Segmental Tibial Non-union in a Young Woman: A Case Report.|https://dx.doi.org/10.13107/jocr.2026.v16.i12.8646
+Nanostructured lipid carriers encapsulating MRSA antibacterial agents for topical wound healing application: in vitro and in vivo evaluation.|https://dx.doi.org/10.1039/d6ra05173a
+Global comparative analysis of MRSA molecular epidemiology: positioning the Middle East in the global resistance landscape - a systematic review and meta-analysis.|https://dx.doi.org/10.3389/fpubh.2026.1958142

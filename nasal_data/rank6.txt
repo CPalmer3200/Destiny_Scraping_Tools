@@ -6,3 +6,5 @@ Immunoinformatics-based identification of a potential vaccine candidate against 
 Defined Parabacteroides species enhance antibody-mediated immunity against bacterial and viral pathogens.|https://dx.doi.org/10.1128/mbio.02679-26
 Preoperative Nasal Irrigation with Chlorhexidine versus Saline and the Risk of Postoperative Meningitis after Endoscopic Endonasal Transsphenoidal Surgery: A Retrospective Cohort Study of 572 Patients.|https://dx.doi.org/10.1055/a-2884-9612
 Development and Characterization of Cellulose Acetate Propionate-Based In Situ Forming Gels Co-loaded with Levofloxacin and Mupirocin for Localized Periodontal Therapy.|https://dx.doi.org/10.1208/s12249-026-03610-4
+Bacterial Meningitis in North and East Africa: Comparative Analysis of Microbiological Characteristics in Tunisia and Ethiopia.|https://dx.doi.org/10.4103/aam.aam_1106_26
+Pemphigus vulgaris case report: When common presentations conceal a rare diagnosis.|https://dx.doi.org/10.4103/jfmpc.jfmpc_1120_26
