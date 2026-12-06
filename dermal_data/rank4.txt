@@ -6,3 +6,4 @@ S-Nitrosoglutathione-Based Nitric Oxide-Releasing Polyamide 56 Coaxial Nanofiber
 Fabrication of Hydrogel Bioadhesive Based on Genipin-Crosslinked Carboxymethyl Chitosan, Gallic Acid-Conjugated Gelatin and Tea Polyphenols.|https://dx.doi.org/10.1002/mabi.70290
 Dual-Functional Quaternary Ammonium Nucleating Agents Balance Crystallization and Antibacterial Activity in Piezoelectric PLA Wound Dressings.|https://dx.doi.org/10.1021/acsami.6c18513
 Injectable Curcumin-Loaded Gellan Gum/Pea Protein Isolate Hydrogels Reinforced with Different Calcium Phosphate Phases: Physicochemical Properties, Drug Release, and Antibacterial Activity.|https://dx.doi.org/10.1021/acsomega.6c06695
+Dynamic hydrogel delivery of broccoli-derived nanovesicles coordinates infection control, immunomodulation, and bone regeneration associated with the integrin-FAK axis in infected bone defects.|https://dx.doi.org/10.1016/j.colsurfb.2026.116372
