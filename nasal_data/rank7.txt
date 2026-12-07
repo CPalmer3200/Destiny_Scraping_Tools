@@ -51,3 +51,6 @@ Covalently anchored layer-by-layer minocycline-loaded chitosan/alginate coating 
 Staged Infection Eradication and Monolateral Rail Bone Transport for a Methicillin-Resistant Staphylococcus aureus-Infected Segmental Tibial Non-union in a Young Woman: A Case Report.|https://dx.doi.org/10.13107/jocr.2026.v16.i12.8646
 Nanostructured lipid carriers encapsulating MRSA antibacterial agents for topical wound healing application: in vitro and in vivo evaluation.|https://dx.doi.org/10.1039/d6ra05173a
 Global comparative analysis of MRSA molecular epidemiology: positioning the Middle East in the global resistance landscape - a systematic review and meta-analysis.|https://dx.doi.org/10.3389/fpubh.2026.1958142
+Chemical Probes to Study Quorum Sensing in Staphylococcus aureus: From Discovery to Delivery.|https://dx.doi.org/10.1021/acs.accounts.6c00654
+ROS/pH Dual-Responsive Dynamic Covalent Hydrogel Enables On-Demand Gallic Acid Release for Diabetic Wound Healing.|https://dx.doi.org/10.1021/acsabm.6c02119
+The fluoride channel genes crcB1 and crcB2 contribute to high-level fluoride resistance and virulence in Staphylococcus aureus.|https://dx.doi.org/10.1186/s12866-026-05662-9

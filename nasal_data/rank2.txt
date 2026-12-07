@@ -11,3 +11,4 @@ Antibiotic resistance and pathogenicity of Staphylococcus aureus isolated from g
 Oxidation-Regulated Calcium Alginate-Gentamicin Foams for Hemostatic and Antibacterial Nasal Packing.|https://dx.doi.org/10.1002/mabi.70291
 [Nasopharyngeal skull base infection involving the craniovertebral junction: a retrospective single-center case series].|https://dx.doi.org/10.3760/cma.j.cn115330-20260604-00329
 Berberine restores mitophagy and alleviates epithelial damage via SRC-FUNDC1 in eosinophilic chronic rhinosinusitis with nasal polyps.|https://dx.doi.org/10.1016/j.phymed.2026.158992
+[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].|https://dx.doi.org/10.3760/cma.j.cn112147-20260930-00594
