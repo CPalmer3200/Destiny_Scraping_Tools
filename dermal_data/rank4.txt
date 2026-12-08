@@ -7,3 +7,7 @@ Fabrication of Hydrogel Bioadhesive Based on Genipin-Crosslinked Carboxymethyl C
 Dual-Functional Quaternary Ammonium Nucleating Agents Balance Crystallization and Antibacterial Activity in Piezoelectric PLA Wound Dressings.|https://dx.doi.org/10.1021/acsami.6c18513
 Injectable Curcumin-Loaded Gellan Gum/Pea Protein Isolate Hydrogels Reinforced with Different Calcium Phosphate Phases: Physicochemical Properties, Drug Release, and Antibacterial Activity.|https://dx.doi.org/10.1021/acsomega.6c06695
 Dynamic hydrogel delivery of broccoli-derived nanovesicles coordinates infection control, immunomodulation, and bone regeneration associated with the integrin-FAK axis in infected bone defects.|https://dx.doi.org/10.1016/j.colsurfb.2026.116372
+Screening of plant essential oils identifies Piper nigrum and Juniperus rigida for incorporation into carboxymethyl cellulose-polyvinyl alcohol hydrogel films as potential multifunctional wound dressings.|https://dx.doi.org/10.1186/s12906-026-05560-7
+Biomimetic Water-Regulation Hydrogel Loaded With Dihydroquercetin for Wound Healing of Pulmonary Air Leakage.|https://dx.doi.org/10.1002/adhm.72097
+Mo2TiC2Tx MXene-Reinforced 3D-Printed Hydroxyapatite/Sodium Alginate/Chitosan Aerogel Scaffolds with Photothermal Antibacterial and Anti-osteosarcoma Activities.|https://dx.doi.org/10.1021/acsabm.6c01764
+Printable GelMA-based antibacterial hydrogel incorporating an HP-β-CD/myrrh inclusion complex for sustained release in wound dressing.|https://dx.doi.org/10.1016/j.bioadv.2026.215333

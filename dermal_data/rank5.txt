@@ -8,3 +8,5 @@ Synergistic Antibacterial Activity of Iron Ions and Cysteine against Gram-Positi
 Combating Dermatological Pathogens with Antimicrobial Photodynamic Therapy: Mechanistic Insights, Therapeutic Advances, and Clinical Translation.|https://dx.doi.org/10.2147/IJN.S634197
 Potential application of arylmethyl berberine derivatives in biofilm infection treatment.|https://dx.doi.org/10.1039/d6md00605a
 L-arginine alleviates polycystic ovary syndrome restore ovulation and androgen levels by regulating gut microbiota.|https://dx.doi.org/10.1038/s41522-026-01132-2
+Exploring virulence, histopathological alterations and host immune gene expression associated with Lactococcus lactis 4NC1 infection in Labeo bata.|https://dx.doi.org/10.3389/fimmu.2026.1944197
+Cyclo(L-Trp-D-Tyr) suppresses ergosterol biosynthesis in Candida albicans for food preservation.|https://dx.doi.org/10.1016/j.fm.2026.105362
