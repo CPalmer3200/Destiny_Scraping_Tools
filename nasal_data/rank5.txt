@@ -10,3 +10,6 @@ Three Benign Breast Tumors in an Adolescent: A Case Report of Bilateral Mastecto
 Breast cancer-related lymphedema mimicking vascular access dysfunction: Successful reuse of an arteriovenous fistula in a hemodialysis patient.|https://dx.doi.org/10.1177/11297298261506755
 Single-center experience with surgical site infection following adult pectus repair.|https://dx.doi.org/10.21037/jtd-2026-1562
 Breast infections following unregulated augmentation practices: a case series and emerging concern in low- and middle-income countries (LMICs).|https://dx.doi.org/10.1016/j.jpra.2026.11.013
+Comparing mesh/matrix outcomes from the Australian Breast Device Registry: A registry-based cohort study.|https://dx.doi.org/10.1016/j.bjps.2026.11.036
+Prophylactic negative pressure wound therapy after surgery for closed abdominal wounds: meta-analysis of randomized clinical trials.|https://dx.doi.org/10.1093/bjsopen/zrag179
+Robot-assisted nipple-sparing mastectomy: initial single-center experience in 12 consecutive cases.|https://dx.doi.org/10.1007/s12282-026-01949-x

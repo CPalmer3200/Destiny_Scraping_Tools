@@ -54,3 +54,9 @@ Global comparative analysis of MRSA molecular epidemiology: positioning the Midd
 Chemical Probes to Study Quorum Sensing in Staphylococcus aureus: From Discovery to Delivery.|https://dx.doi.org/10.1021/acs.accounts.6c00654
 ROS/pH Dual-Responsive Dynamic Covalent Hydrogel Enables On-Demand Gallic Acid Release for Diabetic Wound Healing.|https://dx.doi.org/10.1021/acsabm.6c02119
 The fluoride channel genes crcB1 and crcB2 contribute to high-level fluoride resistance and virulence in Staphylococcus aureus.|https://dx.doi.org/10.1186/s12866-026-05662-9
+A pH-Responsive Multifunctional Hydrogel Incorporating a Dual-Light-Activated PTT/PDT Nanoplatform for MRSA Killing and Infected Burn Wound Regeneration.|https://dx.doi.org/10.1021/acsami.6c19739
+Antibacterial and radiopaque bone materials based on Cu,Na-doped β-tricalcium phosphate: phosphate cements and PMMA composites.|https://dx.doi.org/10.3389/fbioe.2026.1952614
+The clinical challenge of MRSA periprosthetic joint infection: significantly lower success rates and poorer functional outcomes compared to MSSA.|https://dx.doi.org/10.3389/fcimb.2026.1866449
+Bilateral neonatal suppurative submandibular sialadenitis caused by Staphylococcus aureus in an early-term neonate: A case report.|https://dx.doi.org/10.1097/MD.0000000000051847
+Printable GelMA-based antibacterial hydrogel incorporating an HP-β-CD/myrrh inclusion complex for sustained release in wound dressing.|https://dx.doi.org/10.1016/j.bioadv.2026.215333
+Inpatient Volume and Multidrug-Resistant Organism Incidence During a Physician Workforce Disruption.|https://dx.doi.org/10.1001/jamanetworkopen.2026.47733
