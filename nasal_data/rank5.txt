@@ -13,3 +13,5 @@ Breast infections following unregulated augmentation practices: a case series an
 Comparing mesh/matrix outcomes from the Australian Breast Device Registry: A registry-based cohort study.|https://dx.doi.org/10.1016/j.bjps.2026.11.036
 Prophylactic negative pressure wound therapy after surgery for closed abdominal wounds: meta-analysis of randomized clinical trials.|https://dx.doi.org/10.1093/bjsopen/zrag179
 Robot-assisted nipple-sparing mastectomy: initial single-center experience in 12 consecutive cases.|https://dx.doi.org/10.1007/s12282-026-01949-x
+Pyoderma Gangrenosum After Autologous Breast Reconstruction: A Systematic Review of Flap Outcomes.|https://dx.doi.org/10.1097/SAP.0000000000004957
+Preoperative neutrophil-to-lymphocyte ratio is associated with recipient-site infection following free flap reconstruction: a retrospective analysis of 544 cases.|https://dx.doi.org/10.1016/j.jpra.2026.11.021

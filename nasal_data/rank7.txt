@@ -60,3 +60,8 @@ The clinical challenge of MRSA periprosthetic joint infection: significantly low
 Bilateral neonatal suppurative submandibular sialadenitis caused by Staphylococcus aureus in an early-term neonate: A case report.|https://dx.doi.org/10.1097/MD.0000000000051847
 Printable GelMA-based antibacterial hydrogel incorporating an HP-β-CD/myrrh inclusion complex for sustained release in wound dressing.|https://dx.doi.org/10.1016/j.bioadv.2026.215333
 Inpatient Volume and Multidrug-Resistant Organism Incidence During a Physician Workforce Disruption.|https://dx.doi.org/10.1001/jamanetworkopen.2026.47733
+Prevalence of microbiota and antibiotic resistance in odontogenic purulent inflammatory diseases of maxillofacial area.|https://dx.doi.org/10.3389/froh.2026.2021534
+From vegetation regression to giant perivalvular abscess: Dynamic imaging evolution in prosthetic valve endocarditis.|https://dx.doi.org/10.1016/j.idcr.2026.e02820
+The Role of a Dedicated Wound Team in Postoperative Care in a Cardiac Surgery Centre: Outcomes of Secondary Wound Closure in Patients With Postoperative Deep Sternal Wound Healing Disorders.|https://dx.doi.org/10.1111/iwj.71121
+Postoperative quadriplegia following cervical epidural abscess evacuation: the role of mechanical instability and hemodynamic support.|https://dx.doi.org/10.1186/s12871-026-04221-z
+Development and preliminary clinical evaluation of a contamination-controlled UDG-LAMP assay for molecular detection of Staphylococcus aureus and Pseudomonas aeruginosa in cystic fibrosis patients.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117798
