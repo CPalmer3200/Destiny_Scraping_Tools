@@ -2,3 +2,4 @@ A nanocomposite-mediated synergistic division inhibition strategy for selective 
 Targeting the Biofilm-Inflammation Axis in Infected Burn Wounds with Chinese Herbal Medicines: Mechanisms and Translational Challenges.|https://dx.doi.org/10.2147/IDR.S652465
 Case Report: Multidisciplinary management of toxic epidermal necrolysis in an elderly critically ill patient with multidrug exposure and concurrent MRSA pneumonia.|https://dx.doi.org/10.3389/fmed.2026.2021066
 A pH-Responsive Multifunctional Hydrogel Incorporating a Dual-Light-Activated PTT/PDT Nanoplatform for MRSA Killing and Infected Burn Wound Regeneration.|https://dx.doi.org/10.1021/acsami.6c19739
+NIR-Triggered Photothermal-Gated Microneedle Patch for Stage-Responsive Microenvironment Remodeling in Infected Burn Wounds.|https://dx.doi.org/10.1021/acsami.6c12591

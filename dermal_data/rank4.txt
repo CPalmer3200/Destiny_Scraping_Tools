@@ -11,3 +11,6 @@ Screening of plant essential oils identifies Piper nigrum and Juniperus rigida f
 Biomimetic Water-Regulation Hydrogel Loaded With Dihydroquercetin for Wound Healing of Pulmonary Air Leakage.|https://dx.doi.org/10.1002/adhm.72097
 Mo2TiC2Tx MXene-Reinforced 3D-Printed Hydroxyapatite/Sodium Alginate/Chitosan Aerogel Scaffolds with Photothermal Antibacterial and Anti-osteosarcoma Activities.|https://dx.doi.org/10.1021/acsabm.6c01764
 Printable GelMA-based antibacterial hydrogel incorporating an HP-β-CD/myrrh inclusion complex for sustained release in wound dressing.|https://dx.doi.org/10.1016/j.bioadv.2026.215333
+Plant epidermis-inspired catechol-functionalized pomelo peel cellulose hydrogel for diabetic wound healing.|https://dx.doi.org/10.1016/j.carbpol.2026.126049
+Chitosan/PVA Hydrogel Film as Bioactive Dressing for Accelerated Infected Wound Healing.|https://dx.doi.org/10.1080/03639045.2026.2776147
+Metal-ion mediated porphyrinic MOF hydrogel hybrids for enhanced photocatalytic degradation and bacterial inhibition.|https://dx.doi.org/10.1039/d6nr02180h
