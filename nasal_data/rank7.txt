@@ -65,3 +65,8 @@ From vegetation regression to giant perivalvular abscess: Dynamic imaging evolut
 The Role of a Dedicated Wound Team in Postoperative Care in a Cardiac Surgery Centre: Outcomes of Secondary Wound Closure in Patients With Postoperative Deep Sternal Wound Healing Disorders.|https://dx.doi.org/10.1111/iwj.71121
 Postoperative quadriplegia following cervical epidural abscess evacuation: the role of mechanical instability and hemodynamic support.|https://dx.doi.org/10.1186/s12871-026-04221-z
 Development and preliminary clinical evaluation of a contamination-controlled UDG-LAMP assay for molecular detection of Staphylococcus aureus and Pseudomonas aeruginosa in cystic fibrosis patients.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117798
+Complete circularized whole genome of a Staphylococcus aureus strain isolated from the urine of an asymptomatic postmenopausal woman.|https://dx.doi.org/10.1128/mra.00716-26
+Use of Physician-Made Bovine Pericardium Graft to Treat Infection After Endovascular Repair of Abdominal Aortic Aneurysm: A Case Report.|https://dx.doi.org/10.7759/cureus.119366
+Electric networks of infection: a hypothesis linking extracellular electron transfer (EET) with bacterial virulence, biofilm resilience, and cross-species cooperation.|https://dx.doi.org/10.3389/fcimb.2026.1974632
+Immune checkpoint molecules as biomarkers of Staphylococcus aureus bone infection and clinical outcome.|https://dx.doi.org/10.1038/s43856-026-01835-9
+Antimicrobial resistance in three pneumonia-causing bacterial species: the global, regional, and local state of the art.|https://dx.doi.org/10.1016/j.jgeb.2026.100802
