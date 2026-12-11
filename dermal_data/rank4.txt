@@ -14,3 +14,8 @@ Printable GelMA-based antibacterial hydrogel incorporating an HP-β-CD/myrrh inc
 Plant epidermis-inspired catechol-functionalized pomelo peel cellulose hydrogel for diabetic wound healing.|https://dx.doi.org/10.1016/j.carbpol.2026.126049
 Chitosan/PVA Hydrogel Film as Bioactive Dressing for Accelerated Infected Wound Healing.|https://dx.doi.org/10.1080/03639045.2026.2776147
 Metal-ion mediated porphyrinic MOF hydrogel hybrids for enhanced photocatalytic degradation and bacterial inhibition.|https://dx.doi.org/10.1039/d6nr02180h
+NIR-Gated MXene Hydrogel Delivery of Scutellaria baicalensis-Derived Nanovesicles Coordinates Antibacterial and Keap1/Nrf2-Associated Immune Repair in Complex Infected Wound Microenvironments.|https://dx.doi.org/10.1021/acsami.6c18753
+Hierarchical dynamic interactions stabilize poly(lipoic acid)-tannic acid bioadhesive elastomers for infected wound repair.|https://dx.doi.org/10.1016/j.mtbio.2026.103894
+Tetracycline-loaded magnetic nanocomposite based on chitosan-silk fibroin hydrogel/halloysite nanotubes with antibacterial potential for pH-responsive drug delivery and wound healing applications.|https://dx.doi.org/10.1039/d6ra10054f
+Mechanically Robust and Intrinsically Antibacterial Quaternized Chitosan/Poly(vinyl alcohol) Hydrogel for Enhanced Infected Wound Healing.|https://dx.doi.org/10.1021/acsbiomaterials.6c01677
+Dual drug co-delivery within a pH-responsive injectable alginate hydrogel accelerates diabetic infected wound healing through combined antibacterial and immunomodulatory effects.|https://dx.doi.org/10.1080/10717544.2026.2772668

@@ -11,3 +11,6 @@ L-arginine alleviates polycystic ovary syndrome restore ovulation and androgen l
 Exploring virulence, histopathological alterations and host immune gene expression associated with Lactococcus lactis 4NC1 infection in Labeo bata.|https://dx.doi.org/10.3389/fimmu.2026.1944197
 Cyclo(L-Trp-D-Tyr) suppresses ergosterol biosynthesis in Candida albicans for food preservation.|https://dx.doi.org/10.1016/j.fm.2026.105362
 Modulatory effects of bromelain on dual-species oral biofilm formation and quorum sensing-associated inflammatory responses in human cell lines.|https://dx.doi.org/10.1007/s13205-026-05145-8
+Hazard identification of dermal microbial exposure in waste sorting workers: skin microbiota diversity and an environmental-skin interface.|https://dx.doi.org/10.1080/22423982.2026.2761109
+Directionally frozen anisotropic aerogels for rapid hemostasis and reversible adhesion in oral wound management.|https://dx.doi.org/10.1039/d6bm01259k
+Effect of combining curcumin nanoparticles and Hyssopus officinalis hydroalcoholic extract on the expression of the ompA gene associated with multidrug-resistant Acinetobacter baumannii biofilm.|https://dx.doi.org/10.1016/j.jgeb.2026.100804
