@@ -70,3 +70,8 @@ Use of Physician-Made Bovine Pericardium Graft to Treat Infection After Endovasc
 Electric networks of infection: a hypothesis linking extracellular electron transfer (EET) with bacterial virulence, biofilm resilience, and cross-species cooperation.|https://dx.doi.org/10.3389/fcimb.2026.1974632
 Immune checkpoint molecules as biomarkers of Staphylococcus aureus bone infection and clinical outcome.|https://dx.doi.org/10.1038/s43856-026-01835-9
 Antimicrobial resistance in three pneumonia-causing bacterial species: the global, regional, and local state of the art.|https://dx.doi.org/10.1016/j.jgeb.2026.100802
+Antimicrobial susceptibility patterns of symptomatic urinary tract infection among pregnant women at a National Referral Hospital in Uganda.|https://dx.doi.org/10.4314/ahs.v26i3.7
+Methicillin-Resistant Staphylococcus aureus Sternoclavicular Joint Septic Arthritis With Contiguous Sternomanubrial Osteomyelitis in a Patient With Diabetes Mellitus: A Case Report.|https://dx.doi.org/10.7759/cureus.119412
+Ten-Year Multidisciplinary Management of a Triton Tumor in a Young Adult: An Aggressive Sarcoma Case From Diagnosis to Remission.|https://dx.doi.org/10.1002/cnr2.70799
+Fluorophenoxy-Substituted Poly[bis(octafluoropentoxy) phosphazene] Coatings for Blood-Contacting Medical Devices with Enhanced Antimicrobial and Antithrombogenic Properties.|https://dx.doi.org/10.1016/j.actbio.2026.12.029
+NIR-Gated MXene Hydrogel Delivery of Scutellaria baicalensis-Derived Nanovesicles Coordinates Antibacterial and Keap1/Nrf2-Associated Immune Repair in Complex Infected Wound Microenvironments.|https://dx.doi.org/10.1021/acsami.6c18753

@@ -15,3 +15,5 @@ Berberine restores mitophagy and alleviates epithelial damage via SRC-FUNDC1 in 
 Changes in Nasal MRSA and MSSA Carriage Among Hospitalised Patients Before, During and After the COVID-19 Pandemic: A Ten-year Retrospective Surveillance Study.|https://dx.doi.org/10.1016/j.jhin.2026.11.014
 Single-dose intranasal povidone-iodine before implant surgery: an orthopaedic perspective.|https://dx.doi.org/10.1016/j.jhin.2026.11.013
 Small regulatory RNA Teg58 enhances biofilm-mediated chronic infection in healthcare-associated Staphylococcus aureus.|https://dx.doi.org/10.1038/s41522-026-01113-5
+The effect of dupilumab on the microbiome of lesional skin, facial skin, and nose in patients with atopic dermatitis treated with dupilumab in daily practice: data from the BioDay registry.|https://dx.doi.org/10.1128/spectrum.00626-26
+Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildlife interface in southern Italy.|https://dx.doi.org/10.1016/j.onehlt.2026.101688
