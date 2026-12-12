@@ -75,3 +75,5 @@ Methicillin-Resistant Staphylococcus aureus Sternoclavicular Joint Septic Arthri
 Ten-Year Multidisciplinary Management of a Triton Tumor in a Young Adult: An Aggressive Sarcoma Case From Diagnosis to Remission.|https://dx.doi.org/10.1002/cnr2.70799
 Fluorophenoxy-Substituted Poly[bis(octafluoropentoxy) phosphazene] Coatings for Blood-Contacting Medical Devices with Enhanced Antimicrobial and Antithrombogenic Properties.|https://dx.doi.org/10.1016/j.actbio.2026.12.029
 NIR-Gated MXene Hydrogel Delivery of Scutellaria baicalensis-Derived Nanovesicles Coordinates Antibacterial and Keap1/Nrf2-Associated Immune Repair in Complex Infected Wound Microenvironments.|https://dx.doi.org/10.1021/acsami.6c18753
+Human Genetic Variants Associated with Susceptibility and Clinical Outcomes in Staphylococcus aureus Infection: A Systematic Review.|https://dx.doi.org/10.3390/ijms272310516
+3D-Printed Water-Soluble Polymeric Gloves with Antibacterial Activity.|https://dx.doi.org/10.3390/polym18233049

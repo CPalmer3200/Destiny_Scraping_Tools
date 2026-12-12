@@ -17,3 +17,5 @@ Single-dose intranasal povidone-iodine before implant surgery: an orthopaedic pe
 Small regulatory RNA Teg58 enhances biofilm-mediated chronic infection in healthcare-associated Staphylococcus aureus.|https://dx.doi.org/10.1038/s41522-026-01113-5
 The effect of dupilumab on the microbiome of lesional skin, facial skin, and nose in patients with atopic dermatitis treated with dupilumab in daily practice: data from the BioDay registry.|https://dx.doi.org/10.1128/spectrum.00626-26
 Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildlife interface in southern Italy.|https://dx.doi.org/10.1016/j.onehlt.2026.101688
+Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia.|https://dx.doi.org/10.3390/ani16233892
+A Near-infrared-responsive Multifunctional Coating on Magnesium Sinus Stents Toward Immunomodulation and Anti-fibrosis.|https://dx.doi.org/10.1016/j.actbio.2026.12.031
