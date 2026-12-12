@@ -17,3 +17,6 @@ Real-World Concordance and Time-to-Result of 16S rRNA Gene Amplicon Sequencing a
 Foot Disorders in Haemodialysis Patients and Outcomes of Dehydrated Human Amnion/Chorion Membrane for Refractory Foot Ulcers: A Prospective Real-World Observational Study in Japan.|https://dx.doi.org/10.1111/iwj.71124
 Infrared thermography of the diabetic foot in a tropical setting: associations with peripheral arterial disease, infection and osteomyelitis (ETPDG Study).|https://dx.doi.org/10.1016/j.ijid.2026.109343
 Sensing-Integrated Hydrogels for Diabetic Wound Theranostics: From Microenvironment Monitoring to Precision Intervention.|https://dx.doi.org/10.1021/acsabm.6c00672
+Pharmacotherapy of Diabetic Foot Infections.|https://dx.doi.org/10.1007/s40265-026-02433-8
+Postoperative Antibiotic Strategies Following Surgical Management of Diabetic Foot Osteomyelitis in Older Adults: A Systematic Review with Narrative Synthesis.|https://dx.doi.org/10.7417/CT.2027.1548
+Characteristics of hospitalized patients with diabetic foot ulcers by foot deformity status in South Korea: a descriptive comparative study.|https://dx.doi.org/10.7586/jkbns.26.039

@@ -14,3 +14,4 @@ Modulatory effects of bromelain on dual-species oral biofilm formation and quoru
 Hazard identification of dermal microbial exposure in waste sorting workers: skin microbiota diversity and an environmental-skin interface.|https://dx.doi.org/10.1080/22423982.2026.2761109
 Directionally frozen anisotropic aerogels for rapid hemostasis and reversible adhesion in oral wound management.|https://dx.doi.org/10.1039/d6bm01259k
 Effect of combining curcumin nanoparticles and Hyssopus officinalis hydroalcoholic extract on the expression of the ompA gene associated with multidrug-resistant Acinetobacter baumannii biofilm.|https://dx.doi.org/10.1016/j.jgeb.2026.100804
+Discovery of potent and long-lasting anti-MRSA agents inspired by deep-sea brominated flavone scaffolds.|https://dx.doi.org/10.1016/j.bioorg.2026.110887

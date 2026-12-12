@@ -19,3 +19,6 @@ Hierarchical dynamic interactions stabilize poly(lipoic acid)-tannic acid bioadh
 Tetracycline-loaded magnetic nanocomposite based on chitosan-silk fibroin hydrogel/halloysite nanotubes with antibacterial potential for pH-responsive drug delivery and wound healing applications.|https://dx.doi.org/10.1039/d6ra10054f
 Mechanically Robust and Intrinsically Antibacterial Quaternized Chitosan/Poly(vinyl alcohol) Hydrogel for Enhanced Infected Wound Healing.|https://dx.doi.org/10.1021/acsbiomaterials.6c01677
 Dual drug co-delivery within a pH-responsive injectable alginate hydrogel accelerates diabetic infected wound healing through combined antibacterial and immunomodulatory effects.|https://dx.doi.org/10.1080/10717544.2026.2772668
+Core-confined volatile linalool in aligned core-shell fibers via field-free coaxial stretch spinning for stable and sustained antibacterial wound dressings.|https://dx.doi.org/10.1039/d6ra09213f
+Injectable immunomodulatory hydrogel with photothermal antibacterial activity for enhanced type H vessels formation and post-craniotomy scalp infection management.|https://dx.doi.org/10.1186/s12951-026-05075-w
+Rational design of Mn-MOF/MXene heterojunction microneedles for biocompatible ROS therapy of infected wounds.|https://dx.doi.org/10.1186/s12951-026-05041-6
