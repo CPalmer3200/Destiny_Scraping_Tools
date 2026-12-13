@@ -77,3 +77,7 @@ Fluorophenoxy-Substituted Poly[bis(octafluoropentoxy) phosphazene] Coatings for 
 NIR-Gated MXene Hydrogel Delivery of Scutellaria baicalensis-Derived Nanovesicles Coordinates Antibacterial and Keap1/Nrf2-Associated Immune Repair in Complex Infected Wound Microenvironments.|https://dx.doi.org/10.1021/acsami.6c18753
 Human Genetic Variants Associated with Susceptibility and Clinical Outcomes in Staphylococcus aureus Infection: A Systematic Review.|https://dx.doi.org/10.3390/ijms272310516
 3D-Printed Water-Soluble Polymeric Gloves with Antibacterial Activity.|https://dx.doi.org/10.3390/polym18233049
+Risk Factors and Bacteriological Profile of Surgical Site Infections Following Cesarean Section: A Single-Center Prospective Cohort Study From Eastern India.|https://dx.doi.org/10.7759/cureus.119550
+Clinical Characteristics, Epidemiology, and Outcomes of Infective Endocarditis in a Predominantly Hispanic Community at the US-Mexico Border: A Single-Tertiary-Center Experience.|https://dx.doi.org/10.14740/cr2278
+Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC.|https://dx.doi.org/10.1016/j.celrep.2026.118391
+Salvage Reconstruction of Cerebrospinal Fluid Leakage After Failed Latissimus Dorsi Flap Using a Superior Gluteal Artery Perforator-based Gluteus Maximus Flap.|https://dx.doi.org/10.1097/GOX.0000000000008332
