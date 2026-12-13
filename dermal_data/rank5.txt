@@ -16,3 +16,5 @@ Directionally frozen anisotropic aerogels for rapid hemostasis and reversible ad
 Effect of combining curcumin nanoparticles and Hyssopus officinalis hydroalcoholic extract on the expression of the ompA gene associated with multidrug-resistant Acinetobacter baumannii biofilm.|https://dx.doi.org/10.1016/j.jgeb.2026.100804
 Discovery of potent and long-lasting anti-MRSA agents inspired by deep-sea brominated flavone scaffolds.|https://dx.doi.org/10.1016/j.bioorg.2026.110887
 Antimicrobial Photodynamic Therapy Against Staphylococcus spp. and Their Biofilms in Modern Orthopedic Clinical Practice.|https://dx.doi.org/10.3390/ijms272310878
+Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC.|https://dx.doi.org/10.1016/j.celrep.2026.118391
+The role of the microbiome in skin scar progression.|https://dx.doi.org/10.1093/burnst/tkag085

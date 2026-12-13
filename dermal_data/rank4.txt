@@ -23,3 +23,8 @@ Core-confined volatile linalool in aligned core-shell fibers via field-free coax
 Injectable immunomodulatory hydrogel with photothermal antibacterial activity for enhanced type H vessels formation and post-craniotomy scalp infection management.|https://dx.doi.org/10.1186/s12951-026-05075-w
 Rational design of Mn-MOF/MXene heterojunction microneedles for biocompatible ROS therapy of infected wounds.|https://dx.doi.org/10.1186/s12951-026-05041-6
 Development of a Carvacrol-Loaded Foamed Pullulan Hydrogel with an Enhanced Water Content for Active Packaging of Sea Bass Fillets.|https://dx.doi.org/10.3390/foods15234355
+Antioxidant and Antibacterial Activities of Premna serratifolia Leaf Extracts and Fractions, and Their Effects on Wound Healing and Inflammatory-Marker Expression.|https://dx.doi.org/10.1002/fsn3.72669
+Framework-preserving heterointerface engineering of MOF-CuS-Pt nanozymes coordinated with a ROS-responsive hydrogel for integrated infection control and wound microenvironment remodeling.|https://dx.doi.org/10.1016/j.jcis.2026.142192
+Retrospective Machine Learning Prioritization of a Dual-Active Antibacterial for Thermoresponsive Hydrogel Delivery Against Drug-Resistant Wound Pathogens.|https://dx.doi.org/10.2147/IJN.S645278
+A bilayer strategy for wound healing: In vitro assessment of alginate-PVA-BG hydrogel and AgNPs-loaded chitosan scaffolds.|https://dx.doi.org/10.22038/ijbms.2026.94976.20487
+Bacteriophage-Delivering Hydrogels for Treating Staphylococcus aureus-Infected Chronic Wounds.|https://dx.doi.org/10.1177/26416549261506386
