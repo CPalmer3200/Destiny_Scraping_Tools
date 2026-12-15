@@ -81,3 +81,5 @@ Risk Factors and Bacteriological Profile of Surgical Site Infections Following C
 Clinical Characteristics, Epidemiology, and Outcomes of Infective Endocarditis in a Predominantly Hispanic Community at the US-Mexico Border: A Single-Tertiary-Center Experience.|https://dx.doi.org/10.14740/cr2278
 Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC.|https://dx.doi.org/10.1016/j.celrep.2026.118391
 Salvage Reconstruction of Cerebrospinal Fluid Leakage After Failed Latissimus Dorsi Flap Using a Superior Gluteal Artery Perforator-based Gluteus Maximus Flap.|https://dx.doi.org/10.1097/GOX.0000000000008332
+Biofilm forming pathogens in orthopedic implant associated infections: a clinical study from Indonesia.|https://dx.doi.org/10.5194/jbji-11-789-2026
+Left superior intercostal vein malposition of a left internal jugular haemodialysis catheter: a radiological pitfall.|https://dx.doi.org/10.1136/bcr-2026-275260
