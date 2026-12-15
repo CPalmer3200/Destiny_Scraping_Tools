@@ -28,3 +28,4 @@ Framework-preserving heterointerface engineering of MOF-CuS-Pt nanozymes coordin
 Retrospective Machine Learning Prioritization of a Dual-Active Antibacterial for Thermoresponsive Hydrogel Delivery Against Drug-Resistant Wound Pathogens.|https://dx.doi.org/10.2147/IJN.S645278
 A bilayer strategy for wound healing: In vitro assessment of alginate-PVA-BG hydrogel and AgNPs-loaded chitosan scaffolds.|https://dx.doi.org/10.22038/ijbms.2026.94976.20487
 Bacteriophage-Delivering Hydrogels for Treating Staphylococcus aureus-Infected Chronic Wounds.|https://dx.doi.org/10.1177/26416549261506386
+Programmable Dual-Responsive Hydrogel Remodels the Ferroptotic Milieu for Diabetic Wound Healing.|https://dx.doi.org/10.1002/advs.79047
