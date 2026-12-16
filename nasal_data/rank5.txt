@@ -25,3 +25,5 @@ Nursing interventions in the perioperative period for the prevention of complica
 Preoperative localisation of impalpable breast lesions with a radiofrequency identifier device.|https://dx.doi.org/10.1308/rcsann.2026.0139
 Hyperbaric oxygen therapy after nipple-sparing mastectomy: a potential pressure-related complication associated with indwelling surgical drains.|https://dx.doi.org/10.28920/dhm56.4.482-486
 Reconstructive Surgery in Wartime: Challenges and Adaptations in Ukraine.|https://dx.doi.org/10.1002/wjs.70730
+Closed Incision Negative Pressure Therapy for Lower Limb Donor Sites in Head and Neck Reconstruction: Literature Review and Institutional Experience.|https://dx.doi.org/10.53045/jprs.2025-0099
+Cross-border variation in antibiotic strategies and surgical site infections after implant-based breast reconstruction in a Dutch-German border region.|https://dx.doi.org/10.1017/ash.2026.10887

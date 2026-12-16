@@ -86,3 +86,12 @@ Left superior intercostal vein malposition of a left internal jugular haemodialy
 Microsphere-in-Hydrogel Hierarchical Delivery System for Sustained Metformin Release Enhanced Diabetic Wound Healing.|https://dx.doi.org/10.1002/jbm.a.70204
 Dual-function patch integrating an antifouling zwitterionic barrier and bactericidal herbal ointment accelerates healing of anal fistula-like infected wounds.|https://dx.doi.org/10.1177/08853282261518379
 Necrotizing fasciitis masked by diabetes mellitus: a case report.|https://dx.doi.org/10.1186/s13256-026-06635-2
+Infection Prevention Strategies in Neuromodulation: Real-World Antibiotic Prophylaxis and Staphylococcus aureus Screening Practices in the Benelux Region.|https://dx.doi.org/10.1016/j.neurom.2026.10.012
+From Commensal to Catastrophic: Coagulase-Negative Staphylococcus Infection to Cardiac Transplantation.|https://dx.doi.org/10.31486/toj.26.0003
+Contamination of portable equipment with healthcare-associated pathogens: a point-prevalence culture survey in 31 American hospitals.|https://dx.doi.org/10.1017/ash.2026.10816
+Description of oral antibiotic use in Staphylococcus aureus bloodstream infections.|https://dx.doi.org/10.1017/ash.2026.10976
+Hydrogen inhalation attenuates methicillin-resistant Staphylococcus aureus-induced intra-articular knee infection-associated inflammation and osteochondral injury in mice: an animal study integrated with public transcriptomic analyses.|https://dx.doi.org/10.3389/fphar.2026.2015386
+Evaluation of universal screening for Methicillin-resistant Staphylococcus aureus in a hospital trust experiencing decreased admissions during the COVID-19 pandemic.|https://dx.doi.org/10.1186/s13756-026-01806-8
+Treatment with delgocitinib cream is associated with a reduction of Staphylococcus aureus density and pain in patients with mild to severe chronic hand eczema.|https://dx.doi.org/10.1093/bjd/ljag444.062
+Geriatric-onset atopic dermatitis refractory to dupilumab: a diagnostic and therapeutic challenge with microbiome implications.|https://dx.doi.org/10.1093/bjd/ljag444.021
+Sodium diacetate induces ciprofloxacin tolerance in Staphylococcus aureus with a contributory role for AzoR.|https://dx.doi.org/10.1016/j.foodres.2026.121342

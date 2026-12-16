@@ -4,3 +4,4 @@ Update on Antibiotic Resistance Trends in Localized Impetigo and Implications fo
 A Limosilactobacillus reuteri-derived tripeptide kills bacteria and suppresses virulence via membrane disruption and QseC signaling attenuation.|https://dx.doi.org/10.1016/j.micres.2026.128868
 A pilot feasibility study comparing topical acetic acid versus mupirocin for exit site infection prevention in peritoneal dialysis patients - ACES trial.|https://dx.doi.org/10.1177/08968608261516168
 Universal Staphylococcus aureus decolonization in the neonatal intensive care unit.|https://dx.doi.org/10.1017/ice.2026.10631
+Staphylococcus aureus mupirocin susceptibility testing in a neonatal intensive care unit reveals horizontal transmission of a highly resistant strain.|https://dx.doi.org/10.1017/ash.2026.10917

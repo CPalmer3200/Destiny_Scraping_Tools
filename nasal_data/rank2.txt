@@ -20,3 +20,5 @@ Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildl
 Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia.|https://dx.doi.org/10.3390/ani16233892
 A Near-infrared-responsive Multifunctional Coating on Magnesium Sinus Stents Toward Immunomodulation and Anti-fibrosis.|https://dx.doi.org/10.1016/j.actbio.2026.12.031
 Pectoralis major flap reconstruction in poststernotomy sternal dehiscence - A case series.|https://dx.doi.org/10.1371/journal.pone.0364290
+Discontinuing contact precautions did not result in increased healthcare-associated MRSA infections in a large pediatric health system.|https://dx.doi.org/10.1017/ash.2026.10792
+Association of an Operating Room-Centered Preventive Nursing Bundle With Postoperative Cerebrospinal Fluid Leakage After Endoscopic Surgery for Pediatric Skull Base Malignancies: A Retrospective Before-and-After Cohort Study.|https://dx.doi.org/10.62713/aic.4865
