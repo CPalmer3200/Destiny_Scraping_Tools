@@ -18,3 +18,5 @@ Discovery of potent and long-lasting anti-MRSA agents inspired by deep-sea bromi
 Antimicrobial Photodynamic Therapy Against Staphylococcus spp. and Their Biofilms in Modern Orthopedic Clinical Practice.|https://dx.doi.org/10.3390/ijms272310878
 Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial colonization by the surface protein SdrC.|https://dx.doi.org/10.1016/j.celrep.2026.118391
 The role of the microbiome in skin scar progression.|https://dx.doi.org/10.1093/burnst/tkag085
+Niacinamide modulates keratinocyte growth, differentiation-associated gene expression and lipid composition.|https://dx.doi.org/10.1111/ics.70158
+Design, synthesis, and structure-activity relationship (SAR) evaluation of 12-(cinnamamido)berberine derivatives as anti-MRSA agents.|https://dx.doi.org/10.1016/j.bioorg.2026.110902

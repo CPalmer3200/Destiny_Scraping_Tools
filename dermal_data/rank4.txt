@@ -29,3 +29,7 @@ Retrospective Machine Learning Prioritization of a Dual-Active Antibacterial for
 A bilayer strategy for wound healing: In vitro assessment of alginate-PVA-BG hydrogel and AgNPs-loaded chitosan scaffolds.|https://dx.doi.org/10.22038/ijbms.2026.94976.20487
 Bacteriophage-Delivering Hydrogels for Treating Staphylococcus aureus-Infected Chronic Wounds.|https://dx.doi.org/10.1177/26416549261506386
 Programmable Dual-Responsive Hydrogel Remodels the Ferroptotic Milieu for Diabetic Wound Healing.|https://dx.doi.org/10.1002/advs.79047
+Microsphere-in-Hydrogel Hierarchical Delivery System for Sustained Metformin Release Enhanced Diabetic Wound Healing.|https://dx.doi.org/10.1002/jbm.a.70204
+Dual-function patch integrating an antifouling zwitterionic barrier and bactericidal herbal ointment accelerates healing of anal fistula-like infected wounds.|https://dx.doi.org/10.1177/08853282261518379
+Solubilization-to-assembly: arginine-enabled dynamic coordination of hydrophobic bioactives into a multifunctional antibacterial hydrogel.|https://dx.doi.org/10.1039/d6ra08047b
+Injectable thermosensitive biohybrid hydrogels featuring CeMBGN-coated spirulina as a potential multifunctional platform for infected bone repair.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155600
