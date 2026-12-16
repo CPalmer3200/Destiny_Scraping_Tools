@@ -6,3 +6,4 @@ A Limosilactobacillus reuteri-derived tripeptide kills bacteria and suppresses v
 A pilot feasibility study comparing topical acetic acid versus mupirocin for exit site infection prevention in peritoneal dialysis patients - ACES trial.|https://dx.doi.org/10.1177/08968608261516168
 Mupirocin reduces infection with mupirocin-resistant methicillin-resistant Staphylococcus aureus (MRSA): secondary analysis of the CLEAR trial.|https://dx.doi.org/10.1093/jac/dkag435
 Universal Staphylococcus aureus decolonization in the neonatal intensive care unit.|https://dx.doi.org/10.1017/ice.2026.10631
+Staphylococcus aureus mupirocin susceptibility testing in a neonatal intensive care unit reveals horizontal transmission of a highly resistant strain.|https://dx.doi.org/10.1017/ash.2026.10917

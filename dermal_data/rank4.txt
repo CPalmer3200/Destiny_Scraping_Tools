@@ -33,3 +33,4 @@ Microsphere-in-Hydrogel Hierarchical Delivery System for Sustained Metformin Rel
 Dual-function patch integrating an antifouling zwitterionic barrier and bactericidal herbal ointment accelerates healing of anal fistula-like infected wounds.|https://dx.doi.org/10.1177/08853282261518379
 Solubilization-to-assembly: arginine-enabled dynamic coordination of hydrophobic bioactives into a multifunctional antibacterial hydrogel.|https://dx.doi.org/10.1039/d6ra08047b
 Injectable thermosensitive biohybrid hydrogels featuring CeMBGN-coated spirulina as a potential multifunctional platform for infected bone repair.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155600
+Photocurable GelMA/oxidized pullulan/tannic acid composite hydrogels with antioxidant and antibacterial activities.|https://dx.doi.org/10.1080/09205063.2026.2755495
