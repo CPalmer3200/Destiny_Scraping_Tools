@@ -83,3 +83,6 @@ Staphylococcus aureus aggravates atopic dermatitis through enhanced bacterial co
 Salvage Reconstruction of Cerebrospinal Fluid Leakage After Failed Latissimus Dorsi Flap Using a Superior Gluteal Artery Perforator-based Gluteus Maximus Flap.|https://dx.doi.org/10.1097/GOX.0000000000008332
 Biofilm forming pathogens in orthopedic implant associated infections: a clinical study from Indonesia.|https://dx.doi.org/10.5194/jbji-11-789-2026
 Left superior intercostal vein malposition of a left internal jugular haemodialysis catheter: a radiological pitfall.|https://dx.doi.org/10.1136/bcr-2026-275260
+Microsphere-in-Hydrogel Hierarchical Delivery System for Sustained Metformin Release Enhanced Diabetic Wound Healing.|https://dx.doi.org/10.1002/jbm.a.70204
+Dual-function patch integrating an antifouling zwitterionic barrier and bactericidal herbal ointment accelerates healing of anal fistula-like infected wounds.|https://dx.doi.org/10.1177/08853282261518379
+Necrotizing fasciitis masked by diabetes mellitus: a case report.|https://dx.doi.org/10.1186/s13256-026-06635-2

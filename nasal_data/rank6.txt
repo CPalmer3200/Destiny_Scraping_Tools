@@ -13,3 +13,4 @@ A Narrative Review of Pandemic Preparedness for Antimicrobial-Resistant Bacteria
 Antigenic PLGA nanoparticles modulate innate immune responses in Danio rerio larvae.|https://dx.doi.org/10.1016/j.cirep.2026.200314
 Pulmonary Delivery of Nitric Oxide-Releasing Gelatin Nanoparticles for the Treatment of Respiratory Infections.|https://dx.doi.org/10.1021/acs.molpharmaceut.6c00450
 Zoonotic pathogens in dogs imported to Finland -is it risky to adopt a shelter dog?|https://dx.doi.org/10.1016/j.onehlt.2026.101684
+Factors associated with clinical pneumonia and antimicrobial resistance of nasopharyngeal Staphylococcus aureus among children under five attending health facilities in Babati Rural District, Manyara Region, Tanzania: A cross-sectional study.|https://dx.doi.org/10.1371/journal.pone.0364456
