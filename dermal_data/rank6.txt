@@ -2,3 +2,4 @@ Cutaneous Staphylococcus aureus Clearance during Dupilumab, Nemolizumab, and Jan
 Superantigen enrichment and expanded resistome in Staphylococcus aureus isolates from atopic dermatitis patients in Southwest China.|https://dx.doi.org/10.1128/spectrum.02550-26
 The effect of dupilumab on the microbiome of lesional skin, facial skin, and nose in patients with atopic dermatitis treated with dupilumab in daily practice: data from the BioDay registry.|https://dx.doi.org/10.1128/spectrum.00626-26
 Geriatric-onset atopic dermatitis refractory to dupilumab: a diagnostic and therapeutic challenge with microbiome implications.|https://dx.doi.org/10.1093/bjd/ljag444.021
+Prevalent Glutamyl-Endopeptidases in the Commensal Skin Microbiome Have Itch-Relevant Activity.|https://dx.doi.org/10.1021/acsinfecdis.6c00798

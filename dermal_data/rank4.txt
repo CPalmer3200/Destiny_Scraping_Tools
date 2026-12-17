@@ -34,3 +34,6 @@ Dual-function patch integrating an antifouling zwitterionic barrier and bacteric
 Solubilization-to-assembly: arginine-enabled dynamic coordination of hydrophobic bioactives into a multifunctional antibacterial hydrogel.|https://dx.doi.org/10.1039/d6ra08047b
 Injectable thermosensitive biohybrid hydrogels featuring CeMBGN-coated spirulina as a potential multifunctional platform for infected bone repair.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155600
 Photocurable GelMA/oxidized pullulan/tannic acid composite hydrogels with antioxidant and antibacterial activities.|https://dx.doi.org/10.1080/09205063.2026.2755495
+Valorisation of mango kernel waste into a furanone-conjugated pectin hydrogel: a multifunctional biomaterial for enhanced wound-healing.|https://dx.doi.org/10.1080/14786419.2026.2774485
+NIR-responsive FeMn dual-atom carbon dots Nanozyme hydrogel for accelerating infected wound healing.|https://dx.doi.org/10.1016/j.jcis.2026.142200
+Indolicidin-Glucomannan Conjugate Hydrogel for Antibacterial and Immunomodulatory Repair of MRSA-Infected Pressure Ulcers.|https://dx.doi.org/10.1021/acs.biomac.6c01439
