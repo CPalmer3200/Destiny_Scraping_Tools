@@ -37,3 +37,6 @@ Photocurable GelMA/oxidized pullulan/tannic acid composite hydrogels with antiox
 Valorisation of mango kernel waste into a furanone-conjugated pectin hydrogel: a multifunctional biomaterial for enhanced wound-healing.|https://dx.doi.org/10.1080/14786419.2026.2774485
 NIR-responsive FeMn dual-atom carbon dots Nanozyme hydrogel for accelerating infected wound healing.|https://dx.doi.org/10.1016/j.jcis.2026.142200
 Indolicidin-Glucomannan Conjugate Hydrogel for Antibacterial and Immunomodulatory Repair of MRSA-Infected Pressure Ulcers.|https://dx.doi.org/10.1021/acs.biomac.6c01439
+Photothermal antibacterial and anti-osteosarcoma activity screening of Mo(3)C(2)T (x) MXene-reinforced 3D-printed scaffolds for bone implant application.|https://dx.doi.org/10.1039/d6ra07705f
+Doxycycline-loaded PLA/HAp gyroid scaffolds fabricated by stereolithography for localized antibacterial delivery in alveolar bone regeneration.|https://dx.doi.org/10.1016/j.ijpharm.2026.127791
+A photo-responsive carbopol hydrogel reinforced by a perylenediimide and simvastatin coloaded nanozyme for sequential infection control and enhanced wound healing.|https://dx.doi.org/10.1039/d6bm01371f

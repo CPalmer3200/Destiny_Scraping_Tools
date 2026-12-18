@@ -7,3 +7,5 @@ A pilot feasibility study comparing topical acetic acid versus mupirocin for exi
 Mupirocin reduces infection with mupirocin-resistant methicillin-resistant Staphylococcus aureus (MRSA): secondary analysis of the CLEAR trial.|https://dx.doi.org/10.1093/jac/dkag435
 Universal Staphylococcus aureus decolonization in the neonatal intensive care unit.|https://dx.doi.org/10.1017/ice.2026.10631
 Staphylococcus aureus mupirocin susceptibility testing in a neonatal intensive care unit reveals horizontal transmission of a highly resistant strain.|https://dx.doi.org/10.1017/ash.2026.10917
+Comprehensive resistance profiling in Staphylococcus pseudintermedius from canine pyoderma: integrating whole genome and phenotypic data.|https://dx.doi.org/10.3389/fvets.2026.2013649
+Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.|https://dx.doi.org/10.1093/cid/ciag743
