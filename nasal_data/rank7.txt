@@ -100,3 +100,10 @@ The Second Bite: Microbial Infections Post-Snakebite.|https://dx.doi.org/10.1016
 Prevalent Glutamyl-Endopeptidases in the Commensal Skin Microbiome Have Itch-Relevant Activity.|https://dx.doi.org/10.1021/acsinfecdis.6c00798
 Indolicidin-Glucomannan Conjugate Hydrogel for Antibacterial and Immunomodulatory Repair of MRSA-Infected Pressure Ulcers.|https://dx.doi.org/10.1021/acs.biomac.6c01439
 Photoactivated Cobalt(II) Methoxy-Porphyrin-Alginate Beads Integrate Antibacterial Control with Angiogenic Diabetic Wound Repair.|https://dx.doi.org/10.1007/s12010-026-05988-0
+Microbial communities on spectacles and related surfaces and considerations on their hygienic relevance: a narrative review.|https://dx.doi.org/10.7717/peerj.22043
+Photothermal antibacterial and anti-osteosarcoma activity screening of Mo(3)C(2)T (x) MXene-reinforced 3D-printed scaffolds for bone implant application.|https://dx.doi.org/10.1039/d6ra07705f
+A retrospective cohort study of paediatric osteomyelitis in metropolitan Australia.|https://dx.doi.org/10.1177/11795565261514577
+Infective endocarditis in a middle-income country: microbiological profile, culture-negative burden, and in-hospital mortality predictors in a 14-year tertiary-center cohort.|https://dx.doi.org/10.1186/s12941-026-00887-y
+Plant-derived Bioactives in Atopic Dermatitis: From Molecular Mechanisms to Therapeutic Translation.|https://dx.doi.org/10.2174/0127724344518439261202172232
+Superhydrophilic epoxy nanocomposite dip coatings reduce bacterial adhesion on diverse substrates.|https://dx.doi.org/10.1016/j.surfin.2026.111283
+Amyloid A amyloidosis of kidney and minor labial salivary gland result from right knee infection by Methicillin-resistant Staphylococcus epidermidis.|https://dx.doi.org/10.1186/s12882-026-05392-0
