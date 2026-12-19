@@ -107,3 +107,4 @@ Infective endocarditis in a middle-income country: microbiological profile, cult
 Plant-derived Bioactives in Atopic Dermatitis: From Molecular Mechanisms to Therapeutic Translation.|https://dx.doi.org/10.2174/0127724344518439261202172232
 Superhydrophilic epoxy nanocomposite dip coatings reduce bacterial adhesion on diverse substrates.|https://dx.doi.org/10.1016/j.surfin.2026.111283
 Amyloid A amyloidosis of kidney and minor labial salivary gland result from right knee infection by Methicillin-resistant Staphylococcus epidermidis.|https://dx.doi.org/10.1186/s12882-026-05392-0
+Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum cultures: an eight-year retrospective laboratory study.|https://dx.doi.org/10.1007/s10096-026-05741-9
