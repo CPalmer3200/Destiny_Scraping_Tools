@@ -42,3 +42,4 @@ Doxycycline-loaded PLA/HAp gyroid scaffolds fabricated by stereolithography for 
 A photo-responsive carbopol hydrogel reinforced by a perylenediimide and simvastatin coloaded nanozyme for sequential infection control and enhanced wound healing.|https://dx.doi.org/10.1039/d6bm01371f
 Glucose-Responsive Nanozyme Hydrogel for Immunomodulation and Angiogenesis in MRSA-Infected Diabetic Wounds.|https://dx.doi.org/10.1021/acsami.6c17518
 Endogenous albumin-inspired thiol-enhanced tough wet-tissue adhesive for instant wound closure.|https://dx.doi.org/10.1039/d6mh01615d
+pH/ROS-Responsive Cu(2+) Release from a 3D-Printed Hydrogel for Efficient Repair of Infected Wounds.|https://dx.doi.org/10.2147/IJN.S658178

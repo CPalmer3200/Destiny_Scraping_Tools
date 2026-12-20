@@ -33,3 +33,4 @@ From Dressing Claims to Clinical Decisions: A Proposed Clinical Reasoning Framew
 Osteomyelitis Adds Prognostic Information Beyond Infection Severity for Minor Amputation in Diabetes-Related Foot Infection.|https://dx.doi.org/10.1177/15347346261517126
 Molecular confirmation of Bordetella trematum deep soft tissue infection in a diabetic patient: the first report from Turkey.|https://dx.doi.org/10.3855/jidc.22690
 GLUCOPod: Clinical Utility and Acceptability of Intervention With a Continuous Glucose Monitoring System in People With Insulin-Treated Type 2 Diabetes Mellitus Following Hospitalization With Diabetes-Related Foot Disease.|https://dx.doi.org/10.1111/iwj.71136
+Crusted scabies mistaken for uremic skin disease in a hemodialysis-dependent patient: A diagnostic pitfall.|https://dx.doi.org/10.1016/j.idcr.2026.e02843
