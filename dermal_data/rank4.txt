@@ -43,3 +43,6 @@ A photo-responsive carbopol hydrogel reinforced by a perylenediimide and simvast
 Glucose-Responsive Nanozyme Hydrogel for Immunomodulation and Angiogenesis in MRSA-Infected Diabetic Wounds.|https://dx.doi.org/10.1021/acsami.6c17518
 Endogenous albumin-inspired thiol-enhanced tough wet-tissue adhesive for instant wound closure.|https://dx.doi.org/10.1039/d6mh01615d
 pH/ROS-Responsive Cu(2+) Release from a 3D-Printed Hydrogel for Efficient Repair of Infected Wounds.|https://dx.doi.org/10.2147/IJN.S658178
+Thermo-Responsive Antibacterial Hydrogel Tape for Sustained Wound Repair and Optimized Infection Management.|https://dx.doi.org/10.1002/adhm.72127
+Self-assembled berberine-quercetin nanoparticles-incorporated pH-responsive hydrogel promotes diabetic wound healing by regulating macrophage polarization.|https://dx.doi.org/10.1016/j.mtbio.2026.103919
+Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321

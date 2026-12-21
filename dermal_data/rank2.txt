@@ -34,3 +34,6 @@ Osteomyelitis Adds Prognostic Information Beyond Infection Severity for Minor Am
 Molecular confirmation of Bordetella trematum deep soft tissue infection in a diabetic patient: the first report from Turkey.|https://dx.doi.org/10.3855/jidc.22690
 GLUCOPod: Clinical Utility and Acceptability of Intervention With a Continuous Glucose Monitoring System in People With Insulin-Treated Type 2 Diabetes Mellitus Following Hospitalization With Diabetes-Related Foot Disease.|https://dx.doi.org/10.1111/iwj.71136
 Crusted scabies mistaken for uremic skin disease in a hemodialysis-dependent patient: A diagnostic pitfall.|https://dx.doi.org/10.1016/j.idcr.2026.e02843
+Bioactive Composition and Functional Properties of Moringa oleifera Leaf Extract: Chemical Characterization, Antioxidant Capacity, and Antibacterial Activity Against Methicillin-Resistant Staphylococcus aureus.|https://dx.doi.org/10.1002/cbdv.72045
+Quinolone Derivatives for Diabetic Foot Infections: A Review of Design Strategies, Antimicrobial Activity, and Therapeutic Potential.|https://dx.doi.org/10.2174/0113816128536430261207174717
+Meta-transcriptomic analysis identifies suppressed FGF/FGFR signaling as a consistent molecular feature of impaired angiogenic repair in Diabetic Foot Ulcers.|https://dx.doi.org/10.1186/s10020-026-01626-x
