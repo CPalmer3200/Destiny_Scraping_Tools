@@ -109,3 +109,5 @@ Superhydrophilic epoxy nanocomposite dip coatings reduce bacterial adhesion on d
 Amyloid A amyloidosis of kidney and minor labial salivary gland result from right knee infection by Methicillin-resistant Staphylococcus epidermidis.|https://dx.doi.org/10.1186/s12882-026-05392-0
 Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum cultures: an eight-year retrospective laboratory study.|https://dx.doi.org/10.1007/s10096-026-05741-9
 Bacterial co-infection in severe scrub typhus infection.|https://dx.doi.org/10.5492/wjccm.127866
+Factors associated with multidrug-resistant organisms among clinical isolates in a county-level tertiary hospital in China: a retrospective cross-sectional study.|https://dx.doi.org/10.7717/peerj.22074
+Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321
