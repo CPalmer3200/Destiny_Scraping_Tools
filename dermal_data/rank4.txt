@@ -46,3 +46,4 @@ pH/ROS-Responsive Cu(2+) Release from a 3D-Printed Hydrogel for Efficient Repair
 Thermo-Responsive Antibacterial Hydrogel Tape for Sustained Wound Repair and Optimized Infection Management.|https://dx.doi.org/10.1002/adhm.72127
 Self-assembled berberine-quercetin nanoparticles-incorporated pH-responsive hydrogel promotes diabetic wound healing by regulating macrophage polarization.|https://dx.doi.org/10.1016/j.mtbio.2026.103919
 Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321
+Graphene-Tethered Multifunctional Metallic Matrix Systems for Enhanced Antimicrobial Activity and Accelerated Wound Healing in an Excisional Rat Skin Model.|https://dx.doi.org/10.1002/cbdv.71938
