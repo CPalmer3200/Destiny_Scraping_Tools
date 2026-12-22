@@ -33,3 +33,5 @@ Falciform flap suturing reduces seroma and drain duration in mastectomy±axillar
 Outcomes of Free Flap Breast Reconstruction at Academic vs. Non-Academic Centers: A 2005-2025 U.S. Database Study.|https://dx.doi.org/10.1055/a-3031-6330
 Investigation of a Cluster of Atypical Postoperative Infections Following Mastectomy with Breast Reconstruction: A Brief Report.|https://dx.doi.org/10.1016/j.ajic.2026.12.009
 Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.|https://dx.doi.org/10.1016/S1473-3099(26)00583-9
+Risk factors for hospital-acquired infection after gynecological surgery: development and internal validation of a nomogram.|https://dx.doi.org/10.1186/s12905-026-04954-6
+Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Catheter Placement for Malignant Pleural Effusions: A Retrospective Single-Center Cohort Study.|https://dx.doi.org/10.1097/LBR.0000000000001108

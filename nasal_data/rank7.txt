@@ -111,3 +111,10 @@ Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum c
 Bacterial co-infection in severe scrub typhus infection.|https://dx.doi.org/10.5492/wjccm.127866
 Factors associated with multidrug-resistant organisms among clinical isolates in a county-level tertiary hospital in China: a retrospective cross-sectional study.|https://dx.doi.org/10.7717/peerj.22074
 Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321
+Cardiac device related infections: Epidemiology, pathogenesis, diagnosis, and management.|https://dx.doi.org/10.1016/j.ijcrp.2026.200751
+Bacteriophage Therapy for Resistant Wound Infections: A Path Through the Antibiotic Crisis.|https://dx.doi.org/10.1155/cjid/4769941
+When Chest Pain Signals Infection: A Case of Sternoclavicular Septic Arthritis.|https://dx.doi.org/10.7759/cureus.120058
+The relationship between organizational context and nurses' implementation of clinical practice guidelines and patient outcomes in Japanese acute care settings: a cross-sectional survey.|https://dx.doi.org/10.1186/s12912-026-05457-3
+PAH-ACP/MXene enhances dentin remineralization under ultrasound while suppressing bacterial colonization.|https://dx.doi.org/10.1016/j.dental.2026.12.017
+Incidence, predictors and outcomes of transvenous lead extraction (TLE) for cardiac implantable electronic device (CIED) infection in the UK.|https://dx.doi.org/10.1136/openhrt-2026-004581
+Persistent exposure to mycotoxin zearalenone exacerbates virulence, alters antibiotic susceptibility, and increases gut colonization of Staphylococcus aureus in a nematode host.|https://dx.doi.org/10.1016/j.jhazmat.2026.144549
