@@ -118,3 +118,7 @@ The relationship between organizational context and nurses' implementation of cl
 PAH-ACP/MXene enhances dentin remineralization under ultrasound while suppressing bacterial colonization.|https://dx.doi.org/10.1016/j.dental.2026.12.017
 Incidence, predictors and outcomes of transvenous lead extraction (TLE) for cardiac implantable electronic device (CIED) infection in the UK.|https://dx.doi.org/10.1136/openhrt-2026-004581
 Persistent exposure to mycotoxin zearalenone exacerbates virulence, alters antibiotic susceptibility, and increases gut colonization of Staphylococcus aureus in a nematode host.|https://dx.doi.org/10.1016/j.jhazmat.2026.144549
+Permeable In-Textile Electronic Bandage for Wireless and Daily Chronic Wound Infection Management.|https://dx.doi.org/10.1002/adma.76188
+Staphylococcus aureus and coagulase-negative staphylococci in knee periprosthetic joint infection: temporal trends and inflammatory profiles in a seven-year single-center study from Taiwan.|https://dx.doi.org/10.1186/s13018-026-07262-9
+Truncated heavy-chain ferritin improves loading efficiency, stability, and in vitro anti-melanoma and antibacterial activities of Glabridin.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155769
+Interactions between Staphylococcus aureus and the skin.|https://dx.doi.org/10.1016/j.celrep.2026.118558

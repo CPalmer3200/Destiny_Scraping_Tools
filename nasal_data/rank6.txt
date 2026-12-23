@@ -16,3 +16,4 @@ Zoonotic pathogens in dogs imported to Finland -is it risky to adopt a shelter d
 Factors associated with clinical pneumonia and antimicrobial resistance of nasopharyngeal Staphylococcus aureus among children under five attending health facilities in Babati Rural District, Manyara Region, Tanzania: A cross-sectional study.|https://dx.doi.org/10.1371/journal.pone.0364456
 Airborne Chlorine During Simulated Endodontic Irrigation: A Bench-Top and Phantom-Head Laboratory Study.|https://dx.doi.org/10.1111/iej.70328
 Comprehensive resistance profiling in Staphylococcus pseudintermedius from canine pyoderma: integrating whole genome and phenotypic data.|https://dx.doi.org/10.3389/fvets.2026.2013649
+Passive surveillance of Strep A-related conditions using primary healthcare and laboratory data in selected Australian regions: a proof-of-concept study.|https://dx.doi.org/10.33321/cdi.2026.50.069
