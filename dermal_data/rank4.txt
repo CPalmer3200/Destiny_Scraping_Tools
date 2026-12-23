@@ -47,3 +47,4 @@ Thermo-Responsive Antibacterial Hydrogel Tape for Sustained Wound Repair and Opt
 Self-assembled berberine-quercetin nanoparticles-incorporated pH-responsive hydrogel promotes diabetic wound healing by regulating macrophage polarization.|https://dx.doi.org/10.1016/j.mtbio.2026.103919
 Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321
 Graphene-Tethered Multifunctional Metallic Matrix Systems for Enhanced Antimicrobial Activity and Accelerated Wound Healing in an Excisional Rat Skin Model.|https://dx.doi.org/10.1002/cbdv.71938
+Chitosan-graphene oxide scaffolds for cefotaxime delivery. Effect of graphene oxide concentration on in vitro biomineralization, drug loading and sustained release.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155747

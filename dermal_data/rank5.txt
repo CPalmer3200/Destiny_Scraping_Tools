@@ -22,3 +22,4 @@ Niacinamide modulates keratinocyte growth, differentiation-associated gene expre
 Design, synthesis, and structure-activity relationship (SAR) evaluation of 12-(cinnamamido)berberine derivatives as anti-MRSA agents.|https://dx.doi.org/10.1016/j.bioorg.2026.110902
 Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial.|https://dx.doi.org/10.1016/S0140-6736(26)02283-X
 Zinc-sodium lignosulfonate metal-phenolic nanoparticles for the treatment of infectious keratitis by MRSA eradication and inflammation alleviation.|https://dx.doi.org/10.1016/j.mtbio.2026.103920
+Burn blister fluid-derived extracellular vesicles synergistically delivered via hydrogel for integrated pain relief, inflammation control, vascularization, and scar mitigation in diabetic burn wounds.|https://dx.doi.org/10.1186/s12951-026-05138-y
