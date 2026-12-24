@@ -36,3 +36,4 @@ Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis
 Risk factors for hospital-acquired infection after gynecological surgery: development and internal validation of a nomogram.|https://dx.doi.org/10.1186/s12905-026-04954-6
 Combined Outpatient Thoracoscopic Talc Pleurodesis and Tunneled Indwelling Pleural Catheter Placement for Malignant Pleural Effusions: A Retrospective Single-Center Cohort Study.|https://dx.doi.org/10.1097/LBR.0000000000001108
 Management of peri-prosthetic infection in implant-based breast reconstruction: a single-institution experience and a pre-emptive treatment algorithm.|https://dx.doi.org/10.1016/j.bjps.2026.12.009
+Primary chest wall soft tissue hydatid cyst: a case report and systematic review of reported cases.|https://dx.doi.org/10.1186/s13019-026-04673-x

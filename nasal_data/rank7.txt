@@ -122,3 +122,8 @@ Permeable In-Textile Electronic Bandage for Wireless and Daily Chronic Wound Inf
 Staphylococcus aureus and coagulase-negative staphylococci in knee periprosthetic joint infection: temporal trends and inflammatory profiles in a seven-year single-center study from Taiwan.|https://dx.doi.org/10.1186/s13018-026-07262-9
 Truncated heavy-chain ferritin improves loading efficiency, stability, and in vitro anti-melanoma and antibacterial activities of Glabridin.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155769
 Interactions between Staphylococcus aureus and the skin.|https://dx.doi.org/10.1016/j.celrep.2026.118558
+Surgery for infective endocarditis: Staphylococcus aureus versus other microbiological etiologies.|https://dx.doi.org/10.1016/j.xjon.2026.102109
+Inequities in healthcare-associated infections across North America: a systematic review of U.S.-based studies.|https://dx.doi.org/10.1186/s12879-026-14562-2
+Intramedullary nailing versus plate fixation in the Masquelet induced membrane technique for traumatic long bone defects: a retrospective observational study.|https://dx.doi.org/10.20408/jti.2025.0204
+Prosthetic Vascular Graft Infection: Retrospectively Evaluating Antimicrobial Adequacy in a Portuguese Tertiary Hospital.|https://dx.doi.org/10.1016/j.avsg.2026.12.099
+Sequential drug-releasing injectable bone cement with infection-preventive and osteo-immunomodulatory functions for alveolar bone regeneration.|https://dx.doi.org/10.1016/j.ijpharm.2026.127833

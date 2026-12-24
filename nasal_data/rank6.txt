@@ -17,3 +17,6 @@ Factors associated with clinical pneumonia and antimicrobial resistance of nasop
 Airborne Chlorine During Simulated Endodontic Irrigation: A Bench-Top and Phantom-Head Laboratory Study.|https://dx.doi.org/10.1111/iej.70328
 Comprehensive resistance profiling in Staphylococcus pseudintermedius from canine pyoderma: integrating whole genome and phenotypic data.|https://dx.doi.org/10.3389/fvets.2026.2013649
 Passive surveillance of Strep A-related conditions using primary healthcare and laboratory data in selected Australian regions: a proof-of-concept study.|https://dx.doi.org/10.33321/cdi.2026.50.069
+Infective Endocarditis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.|https://dx.doi.org/10.1002/mco2.71251
+Time-resolved metagenomics reveals microbiome-resistome crosstalk and population-genomic turnover in a One Health ecosystem.|https://dx.doi.org/10.1073/pnas.2619915123
+Integrated rumen metagenomics and metabolomics rumen ecosystem destabilization in finishing bulls fed high levels of sorghum distiller's grains with solubles.|https://dx.doi.org/10.1128/msystems.01288-26

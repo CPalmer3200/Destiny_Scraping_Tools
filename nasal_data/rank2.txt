@@ -26,3 +26,4 @@ Rare Case of Subperiosteal Abscess in a Neonate With Literature Review.|https://
 Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.|https://dx.doi.org/10.1093/cid/ciag743
 Fatal Neonatal Sepsis in Suspected Bart Syndrome: A Case Report.|https://dx.doi.org/10.7759/cureus.120008
 The cellular esterase FrmB controls metabolic homeostasis and small-colony variant formation in Staphylococcus aureus.|https://dx.doi.org/10.1128/jb.00593-26
+Individual bacterial taxa drive colonization resistance to methicillin-resistant Staphylococcus aureus in human nasal microbiome samples.|https://dx.doi.org/10.1128/msystems.00991-26
