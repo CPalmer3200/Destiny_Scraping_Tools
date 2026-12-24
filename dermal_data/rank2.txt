@@ -37,3 +37,8 @@ Crusted scabies mistaken for uremic skin disease in a hemodialysis-dependent pat
 Bioactive Composition and Functional Properties of Moringa oleifera Leaf Extract: Chemical Characterization, Antioxidant Capacity, and Antibacterial Activity Against Methicillin-Resistant Staphylococcus aureus.|https://dx.doi.org/10.1002/cbdv.72045
 Quinolone Derivatives for Diabetic Foot Infections: A Review of Design Strategies, Antimicrobial Activity, and Therapeutic Potential.|https://dx.doi.org/10.2174/0113816128536430261207174717
 Meta-transcriptomic analysis identifies suppressed FGF/FGFR signaling as a consistent molecular feature of impaired angiogenic repair in Diabetic Foot Ulcers.|https://dx.doi.org/10.1186/s10020-026-01626-x
+Long-Term Daily Chlorhexidine Foot Cleansing Reduces Staphylococcal Burden on the Feet of People With Prior Diabetic Foot Complications.|https://dx.doi.org/10.1093/ofid/ofag697
+Antibiotic-loaded bone cement for the treatment of diabetic foot ulcers: an umbrella review of systematic reviews and meta-analyses.|https://dx.doi.org/10.3389/fendo.2026.1972350
+Automated Detection, Bone-Level Localization, and Structured Reporting of Diabetic Foot Osteomyelitis on Plain Radiographs.|https://dx.doi.org/10.1109/EMBC60369.2026.11837430
+Estimating Amputation Risk in Diabetes Related Foot Ulcers Using Thermal Imaging.|https://dx.doi.org/10.1109/EMBC60369.2026.11837595
+Low Serum Uric Acid and Diabetic Foot Infection: Implications for Filipino Patients.|https://dx.doi.org/10.1177/15347346261518464
