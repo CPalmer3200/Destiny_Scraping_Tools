@@ -24,3 +24,4 @@ Local antibiotic irrigation versus saline to prevent implant infection after bre
 Zinc-sodium lignosulfonate metal-phenolic nanoparticles for the treatment of infectious keratitis by MRSA eradication and inflammation alleviation.|https://dx.doi.org/10.1016/j.mtbio.2026.103920
 Burn blister fluid-derived extracellular vesicles synergistically delivered via hydrogel for integrated pain relief, inflammation control, vascularization, and scar mitigation in diabetic burn wounds.|https://dx.doi.org/10.1186/s12951-026-05138-y
 [Antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis].|https://dx.doi.org/10.3760/cma.j.cn112150-20251226-01227
+3D-Printed and Bioprinted Patches for Wound Healing: A Critical Review of Materials, Printing Technologies, Biological Mechanisms and Translational Evidence.|https://dx.doi.org/10.3390/jfb17120616

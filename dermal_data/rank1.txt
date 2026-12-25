@@ -9,3 +9,4 @@ Anti-freezing and dry-resistant eutectic gel with improved mechanical and antiba
 Engineered cryo-dead macrophages promote healing of MRSA-infected burn wounds via precise, long-acting photodynamic/antibiotic bacterial killing and broad-spectrum anti-inflammation.|https://dx.doi.org/10.1186/s12951-026-05121-7
 ECM-Integrated Polyurethane Sponges Loaded with CeO2@PDA for Burn Wound Repair.|https://dx.doi.org/10.1021/acs.langmuir.6c05711
 Ligand-Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe-N -C Nanozyme.|https://dx.doi.org/10.1002/anie.7096234
+Combined Effect of Carbon Quantum Dot-Chitosan Hydrogel and Bioptron Light Therapy on Healing, Inflammation and TNF-α Expression in Staphylococcus aureus-Infected Rat Wounds: Histological, Immunohistochemical and In Silico Study.|https://dx.doi.org/10.3390/jfb17120609

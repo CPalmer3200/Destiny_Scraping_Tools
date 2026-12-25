@@ -5,3 +5,4 @@ Characterizing the role of Staphylococcus aureus 5-oxoproline metabolism and tra
 Staphylococcus lugdunensis Endocarditis After Vasectomy.|https://dx.doi.org/10.1016/j.jaccas.2026.111793
 Multi-target In silico Identification of Traditional Medicinal Compounds Against Staphylococcal Scalded Skin Syndrome-associated Proteins.|https://dx.doi.org/10.2174/0118715230505280261202101136
 Passive surveillance of Strep A-related conditions using primary healthcare and laboratory data in selected Australian regions: a proof-of-concept study.|https://dx.doi.org/10.33321/cdi.2026.50.069
+What should clinicians know about vaccination and skin-associated infectious diseases?|https://dx.doi.org/10.1080/14760584.2026.2784078

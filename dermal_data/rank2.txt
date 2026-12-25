@@ -42,3 +42,5 @@ Antibiotic-loaded bone cement for the treatment of diabetic foot ulcers: an umbr
 Automated Detection, Bone-Level Localization, and Structured Reporting of Diabetic Foot Osteomyelitis on Plain Radiographs.|https://dx.doi.org/10.1109/EMBC60369.2026.11837430
 Estimating Amputation Risk in Diabetes Related Foot Ulcers Using Thermal Imaging.|https://dx.doi.org/10.1109/EMBC60369.2026.11837595
 Low Serum Uric Acid and Diabetic Foot Infection: Implications for Filipino Patients.|https://dx.doi.org/10.1177/15347346261518464
+Host-Derived Metabolic Signals and Staphylococcal Cytotoxin Expression in Diabetes-Associated Infections: Mechanisms of Immune Cell Injury and Tissue Damage.|https://dx.doi.org/10.3390/toxins18120546
+Characteristics and Outcomes of 252 People with Diabetes Who Underwent Toe Amputation.|https://dx.doi.org/10.3390/japma116060119

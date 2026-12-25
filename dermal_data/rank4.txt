@@ -48,3 +48,10 @@ Self-assembled berberine-quercetin nanoparticles-incorporated pH-responsive hydr
 Bacteria-Targeting Glycopolymer Enables N-Halamine/Biochar Complex Hydrogel with Enhanced Antibacterial Performance for Infected Wound Repair.|https://dx.doi.org/10.1021/acsami.6c19321
 Graphene-Tethered Multifunctional Metallic Matrix Systems for Enhanced Antimicrobial Activity and Accelerated Wound Healing in an Excisional Rat Skin Model.|https://dx.doi.org/10.1002/cbdv.71938
 Chitosan-graphene oxide scaffolds for cefotaxime delivery. Effect of graphene oxide concentration on in vitro biomineralization, drug loading and sustained release.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155747
+Antibacterial and Antibiofilm Characterization of Phenolic Acid-Incorporated Hemostatic Shape Memory Polymer Foams for Traumatic Wound Infection Prevention.|https://dx.doi.org/10.1002/jbm.b.70214
+Platinum/glucose oxidase cascade nanozyme immobilized silk fibroin-based supramolecular hydrogel for promoting diabetic wound healing by remodeling wound microenvironment.|https://dx.doi.org/10.1016/j.colsurfb.2026.116432
+A Thermoresponsive Pullulan-Based Hydrogel for Local α-Mangostin Delivery in Experimental Periodontitis.|https://dx.doi.org/10.3390/jfb17120646
+GelMA-HNT Nanocomposite Film as Dual-Drug Delivery System of Neomycin Sulphate and Carvacrol Against Staphylococcus aureus Skin Infections: Physicochemical, Structural, Mechanical Properties and Antibacterial Activity.|https://dx.doi.org/10.3390/jfb17120642
+Multi-Ion-Doped Mesoporous Bioactive Glass Particles: Characterization, Ciprofloxacin Loading and Release, and Application as Fillers in Composite Hydrogels.|https://dx.doi.org/10.3390/jfb17120608
+Beyond Eye Drops: Bioinspired Collagen-Derived Corneal Shields for Ocular Drug Delivery.|https://dx.doi.org/10.3390/biomimetics11120875
+Humidity-Engineered Hydrogel Lacrimal Intracanalicular Plugs With Antibacterial Protection and on-Demand Degradation for Dry Eye Disease.|https://dx.doi.org/10.1002/adma.76218
