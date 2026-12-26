@@ -55,3 +55,4 @@ GelMA-HNT Nanocomposite Film as Dual-Drug Delivery System of Neomycin Sulphate a
 Multi-Ion-Doped Mesoporous Bioactive Glass Particles: Characterization, Ciprofloxacin Loading and Release, and Application as Fillers in Composite Hydrogels.|https://dx.doi.org/10.3390/jfb17120608
 Beyond Eye Drops: Bioinspired Collagen-Derived Corneal Shields for Ocular Drug Delivery.|https://dx.doi.org/10.3390/biomimetics11120875
 Humidity-Engineered Hydrogel Lacrimal Intracanalicular Plugs With Antibacterial Protection and on-Demand Degradation for Dry Eye Disease.|https://dx.doi.org/10.1002/adma.76218
+Multienzyme-Integrated Smart Hydrogel with Spatiotemporally Regulated H2O2 Dynamics and NO Release for Diabetic Wound Management.|https://dx.doi.org/10.1021/acs.biomac.6c02182
