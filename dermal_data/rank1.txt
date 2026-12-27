@@ -10,3 +10,4 @@ Engineered cryo-dead macrophages promote healing of MRSA-infected burn wounds vi
 ECM-Integrated Polyurethane Sponges Loaded with CeO2@PDA for Burn Wound Repair.|https://dx.doi.org/10.1021/acs.langmuir.6c05711
 Ligand-Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe-N -C Nanozyme.|https://dx.doi.org/10.1002/anie.7096234
 Combined Effect of Carbon Quantum Dot-Chitosan Hydrogel and Bioptron Light Therapy on Healing, Inflammation and TNF-α Expression in Staphylococcus aureus-Infected Rat Wounds: Histological, Immunohistochemical and In Silico Study.|https://dx.doi.org/10.3390/jfb17120609
+Anti-inflammatory and antibacterial chitosan-human extracellular matrix composite gel to treat burn wounds.|https://dx.doi.org/10.1080/09205063.2026.2782834
