@@ -47,3 +47,8 @@ Characteristics and Outcomes of 252 People with Diabetes Who Underwent Toe Amput
 Preservation of an infected cardiac implantable electronic device and lower limb by localised high-concentration antibiotic administration and simplified surgery.|https://dx.doi.org/10.1136/bcr-2026-275955
 Orthoplastic service model implementation is associated with improved outcomes in microvascular extremity reconstruction.|https://dx.doi.org/10.1016/j.injury.2026.114015
 Clinical utility of methicillin-resistant Staphylococcus aureus (MRSA) nasal swab polymerase chain reaction (PCR) for diabetic foot infections, osteomyelitis, and joint infections in adult patients.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117827
+Macrophage-centered immunoengineering of functional hydrogels for diabetic wound repair: immunometabolic, epigenetic, and mechanobiological design principles.|https://dx.doi.org/10.3389/fbioe.2026.1988862
+Diabetic foot ulcers as a failure of inflammatory resolution: pathophysiology, immune dysfunction and therapeutic modalities - a critical narrative review.|https://dx.doi.org/10.3389/fendo.2026.2044785
+The Skin as a Window to Diabetes: A Narrative Review of Cutaneous Manifestations.|https://dx.doi.org/10.7759/cureus.120200
+Regional immune ecology in diabetic foot ulcers: macrophage-neutrophil-stromal crosstalk and phenotype-guided repair.|https://dx.doi.org/10.3389/fimmu.2026.1970560
+Beyond the ABI: multimodal foot perfusion assessment in diabetes-related ulceration.|https://dx.doi.org/10.3389/fendo.2026.2018586

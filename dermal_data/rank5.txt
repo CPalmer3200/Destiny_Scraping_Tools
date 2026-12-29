@@ -26,3 +26,5 @@ Burn blister fluid-derived extracellular vesicles synergistically delivered via 
 [Antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis].|https://dx.doi.org/10.3760/cma.j.cn112150-20251226-01227
 3D-Printed and Bioprinted Patches for Wound Healing: A Critical Review of Materials, Printing Technologies, Biological Mechanisms and Translational Evidence.|https://dx.doi.org/10.3390/jfb17120616
 Surgical site infection and impaired wound healing: Cellular signaling crosstalk between innate immunity, inflammatory resolution, and tissue regeneration.|https://dx.doi.org/10.1016/j.tice.2026.104277
+A novel dual nanoparticle-nanogel co-delivery system of benzalkonium bromide with enhanced antibacterial and antibiofilm activity for MRSA infected wound healing.|https://dx.doi.org/10.3389/fmicb.2026.1925559
+Inhibition of Malassezia furfur and modulation of dandruff-associated scalp microbiota by the cell-free fermentation supernatant of Lactiplantibacillus plantarum DZ041.|https://dx.doi.org/10.3389/fcimb.2026.2009169
