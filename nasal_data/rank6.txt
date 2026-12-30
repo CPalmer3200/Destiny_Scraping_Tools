@@ -1,2 +1,3 @@
 What should clinicians know about vaccination and skin-associated infectious diseases?|https://dx.doi.org/10.1080/14760584.2026.2784078
 Incidence and Modifiable Etiological Factors of Surgical-Site Infection: A European Prospective Multicenter Cohort Study.|https://dx.doi.org/10.1093/ofid/ofag803
+A modular STING-activating nanotoxoid platform for vaccination against multiple bacterial pathogens.|https://dx.doi.org/10.1016/j.biomaterials.2026.124888

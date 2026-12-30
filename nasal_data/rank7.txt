@@ -5,3 +5,7 @@ Oral azithromycin and rifampicin for chronic suppression of a recurrent prosthet
 Response surface modeling through the Box-Behnken approach to optimize the surface adhesion inhibitory action of Hellenia speciosa rhizome extract against Staphylococcus aureus.|https://dx.doi.org/10.3389/fmicb.2026.2017999
 Bacterial contamination of eyeglasses among university students: A neglected reservoir of microbes.|https://dx.doi.org/10.4103/jfmpc.jfmpc_1069_26
 Subinhibitory biocide exposure and antibiotic resistance in ESKAPE pathogens: mechanisms, wet reservoirs, and limits of clinical attribution.|https://dx.doi.org/10.3389/fcimb.2026.2049253
+Linezolid or clindamycin? choosing antitoxin therapy for necrotizing skin and soft tissue infections.|https://dx.doi.org/10.1097/QCO.0000000000001259
+Transcatheter aortic valve implantation in patients with infective endocarditis and prohibitive surgical risk: A series of five cases.|https://dx.doi.org/10.1016/j.eimce.2026.503355
+Conductive Dynamic Polysaccharide Hydrogel Dressing for Second Near-Infrared-Triggered Photothermal/Nitric Oxide Antibiofilm Therapy and Wound Monitoring.|https://dx.doi.org/10.1021/acsami.6c24530
+Double-Layer Electrospun Membrane with Antibacterial, Anti-inflammatory, and Antioxidant Functions for Tendon Repair.|https://dx.doi.org/10.1021/acsabm.6c02035
