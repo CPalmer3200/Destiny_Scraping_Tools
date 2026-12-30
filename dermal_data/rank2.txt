@@ -52,3 +52,5 @@ Diabetic foot ulcers as a failure of inflammatory resolution: pathophysiology, i
 The Skin as a Window to Diabetes: A Narrative Review of Cutaneous Manifestations.|https://dx.doi.org/10.7759/cureus.120200
 Regional immune ecology in diabetic foot ulcers: macrophage-neutrophil-stromal crosstalk and phenotype-guided repair.|https://dx.doi.org/10.3389/fimmu.2026.1970560
 Beyond the ABI: multimodal foot perfusion assessment in diabetes-related ulceration.|https://dx.doi.org/10.3389/fendo.2026.2018586
+Bacterial spectrum characteristics in diabetic foot patients with osteomyelitis and biofilm formation of Pseudomonas aeruginosa.|https://dx.doi.org/10.3389/fcimb.2026.1998485
+Does intraosseous delivery increase local vancomycin concentrations during below-knee amputation? A randomized trial in patients with ischemic diabetic foot infection.|https://dx.doi.org/10.1016/j.fas.2026.12.011

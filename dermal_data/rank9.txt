@@ -7,3 +7,4 @@ Multi-target In silico Identification of Traditional Medicinal Compounds Against
 Passive surveillance of Strep A-related conditions using primary healthcare and laboratory data in selected Australian regions: a proof-of-concept study.|https://dx.doi.org/10.33321/cdi.2026.50.069
 What should clinicians know about vaccination and skin-associated infectious diseases?|https://dx.doi.org/10.1080/14760584.2026.2784078
 Toxic Shock Syndrome Caused by Toxic Shock Syndrome Toxin-1-Producing Staphylococcus aureus Infection in a Term Neonate: A Case Report.|https://dx.doi.org/10.1155/crpe/1265777
+Long-acting antibiotics 10 years later: how much have they really changed clinical practice of acute bacterial skin and skin structure infections?|https://dx.doi.org/10.1097/QCO.0000000000001268
