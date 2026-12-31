@@ -9,3 +9,7 @@ Linezolid or clindamycin? choosing antitoxin therapy for necrotizing skin and so
 Transcatheter aortic valve implantation in patients with infective endocarditis and prohibitive surgical risk: A series of five cases.|https://dx.doi.org/10.1016/j.eimce.2026.503355
 Conductive Dynamic Polysaccharide Hydrogel Dressing for Second Near-Infrared-Triggered Photothermal/Nitric Oxide Antibiofilm Therapy and Wound Monitoring.|https://dx.doi.org/10.1021/acsami.6c24530
 Double-Layer Electrospun Membrane with Antibacterial, Anti-inflammatory, and Antioxidant Functions for Tendon Repair.|https://dx.doi.org/10.1021/acsabm.6c02035
+Microenvironment-Responsive Nanocomposite Bone Cement Enables Spatiotemporally Programmed Therapy for MRSA-Induced Chronic Osteomyelitis.|https://dx.doi.org/10.1002/adhm.72175
+Rapid mecA enzyme-linked oligonucleotide assay for methicillin-resistant Staphylococcus aureus diagnosis using non-contact alternating current electric-field mixing.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117861
+Surgical Management of Cervical Facet Joint Septic Arthritis.|https://dx.doi.org/10.31053/1853.0605.v83.n4.50750
+Biodegradable Temporizing Matrix: Infection Risk Factors and Management Strategies.|https://dx.doi.org/10.1093/jbcr/irag217
