@@ -11,3 +11,5 @@ ECM-Integrated Polyurethane Sponges Loaded with CeO2@PDA for Burn Wound Repair.|
 Ligand-Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe-N -C Nanozyme.|https://dx.doi.org/10.1002/anie.7096234
 Combined Effect of Carbon Quantum Dot-Chitosan Hydrogel and Bioptron Light Therapy on Healing, Inflammation and TNF-α Expression in Staphylococcus aureus-Infected Rat Wounds: Histological, Immunohistochemical and In Silico Study.|https://dx.doi.org/10.3390/jfb17120609
 Anti-inflammatory and antibacterial chitosan-human extracellular matrix composite gel to treat burn wounds.|https://dx.doi.org/10.1080/09205063.2026.2782834
+Glucose-triggered self-amplifying ZIF-8-Cu(2)O/GOX cascade nanozyme for synergistic antibacterial wound therapy.|https://dx.doi.org/10.1016/j.colsurfb.2026.116450
+Biodegradable Temporizing Matrix: Infection Risk Factors and Management Strategies.|https://dx.doi.org/10.1093/jbcr/irag217

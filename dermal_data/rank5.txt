@@ -28,3 +28,5 @@ Burn blister fluid-derived extracellular vesicles synergistically delivered via 
 Surgical site infection and impaired wound healing: Cellular signaling crosstalk between innate immunity, inflammatory resolution, and tissue regeneration.|https://dx.doi.org/10.1016/j.tice.2026.104277
 A novel dual nanoparticle-nanogel co-delivery system of benzalkonium bromide with enhanced antibacterial and antibiofilm activity for MRSA infected wound healing.|https://dx.doi.org/10.3389/fmicb.2026.1925559
 Inhibition of Malassezia furfur and modulation of dandruff-associated scalp microbiota by the cell-free fermentation supernatant of Lactiplantibacillus plantarum DZ041.|https://dx.doi.org/10.3389/fcimb.2026.2009169
+Glycols as skin penetration enhancers: molecular structure and dynamics associated with macroscopic barrier properties.|https://dx.doi.org/10.1016/j.ijpharm.2026.127850
+Dysregulated immune-inflammatory microenvironment impairs wound healing and flap survival in diabetic foot ulcers: mechanisms and translational perspectives.|https://dx.doi.org/10.3389/fimmu.2026.1997611

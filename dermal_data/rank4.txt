@@ -63,3 +63,5 @@ Correction to "Versatile Hydrogel Dressing With Skin Adaptiveness and Mild Photo
 Antibacterial Activity and Membrane-Associated Effects of Aqueous Pomegranate Peel (Punica granatum L.) Extract: Toward Potential Topical Applications.|https://dx.doi.org/10.1155/ijm/1891079
 Conductive Dynamic Polysaccharide Hydrogel Dressing for Second Near-Infrared-Triggered Photothermal/Nitric Oxide Antibiofilm Therapy and Wound Monitoring.|https://dx.doi.org/10.1021/acsami.6c24530
 Microenvironment-responsive dual-dynamic carboxymethyl chitosan/ellagic acid hydrogel incorporating Angelicae Dahuricae Radix-derived carbon dots for accelerated cutaneous wound repair.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155796
+A phage-assisted peptidoglycan-containing PVA hydrogel colorimetric platform for detection of Staphylococcus aureus in bronchoalveolar lavage fluid and blood.|https://dx.doi.org/10.1016/j.bios.2026.119548
+Curcumin-loaded protein-polysaccharide hydrogel coating for chicken breast preservation: Molecular interactions and control of microbial growth and lipid oxidation.|https://dx.doi.org/10.1016/j.ijfoodmicro.2026.112217
