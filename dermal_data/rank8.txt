@@ -11,3 +11,4 @@ Comprehensive resistance profiling in Staphylococcus pseudintermedius from canin
 Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.|https://dx.doi.org/10.1093/cid/ciag743
 Integrated rumen metagenomics and metabolomics rumen ecosystem destabilization in finishing bulls fed high levels of sorghum distiller's grains with solubles.|https://dx.doi.org/10.1128/msystems.01288-26
 Hospital transmission of methicillin-resistant Staphylococcus aureus driven by addictive mupA plasmids.|https://dx.doi.org/10.1093/infdis/jiag620
+Methylene blue for MRSA nasal decolonization, including mupirocin-resistant strains: a rat model study supported by in vitro investigations.|https://dx.doi.org/10.1128/spectrum.02190-26

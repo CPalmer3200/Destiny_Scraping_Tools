@@ -13,3 +13,4 @@ Combined Effect of Carbon Quantum Dot-Chitosan Hydrogel and Bioptron Light Thera
 Anti-inflammatory and antibacterial chitosan-human extracellular matrix composite gel to treat burn wounds.|https://dx.doi.org/10.1080/09205063.2026.2782834
 Glucose-triggered self-amplifying ZIF-8-Cu(2)O/GOX cascade nanozyme for synergistic antibacterial wound therapy.|https://dx.doi.org/10.1016/j.colsurfb.2026.116450
 Biodegradable Temporizing Matrix: Infection Risk Factors and Management Strategies.|https://dx.doi.org/10.1093/jbcr/irag217
+Dynamic Immune Dysregulation in Severe Burn-Associated Sepsis After Combat Injury During the War in Ukraine: A Case Report.|https://dx.doi.org/10.2147/OAEM.S647179

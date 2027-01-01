@@ -30,3 +30,4 @@ A novel dual nanoparticle-nanogel co-delivery system of benzalkonium bromide wit
 Inhibition of Malassezia furfur and modulation of dandruff-associated scalp microbiota by the cell-free fermentation supernatant of Lactiplantibacillus plantarum DZ041.|https://dx.doi.org/10.3389/fcimb.2026.2009169
 Glycols as skin penetration enhancers: molecular structure and dynamics associated with macroscopic barrier properties.|https://dx.doi.org/10.1016/j.ijpharm.2026.127850
 Dysregulated immune-inflammatory microenvironment impairs wound healing and flap survival in diabetic foot ulcers: mechanisms and translational perspectives.|https://dx.doi.org/10.3389/fimmu.2026.1997611
+Measuring Biofilm in a Mouse Model of Cutaneous Leishmaniasis.|https://dx.doi.org/10.3791/75847

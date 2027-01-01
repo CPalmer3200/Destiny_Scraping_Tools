@@ -65,3 +65,7 @@ Conductive Dynamic Polysaccharide Hydrogel Dressing for Second Near-Infrared-Tri
 Microenvironment-responsive dual-dynamic carboxymethyl chitosan/ellagic acid hydrogel incorporating Angelicae Dahuricae Radix-derived carbon dots for accelerated cutaneous wound repair.|https://dx.doi.org/10.1016/j.ijbiomac.2026.155796
 A phage-assisted peptidoglycan-containing PVA hydrogel colorimetric platform for detection of Staphylococcus aureus in bronchoalveolar lavage fluid and blood.|https://dx.doi.org/10.1016/j.bios.2026.119548
 Curcumin-loaded protein-polysaccharide hydrogel coating for chicken breast preservation: Molecular interactions and control of microbial growth and lipid oxidation.|https://dx.doi.org/10.1016/j.ijfoodmicro.2026.112217
+Piezoelectric-ionic composite dressings with enhanced electrical output and bioactivity for ultrasound-assisted diabetic wound healing.|https://dx.doi.org/10.1016/j.colsurfb.2026.116447
+Neutrophil Extracellular Trap-Inspired Dynamic Hyaluronic Acid Biointerface for Bacterial Capture and Biofilm-Infected Wound Repair.|https://dx.doi.org/10.1002/advs.79301
+Gallic acid-modified chitosan/hyaluronic acid composite hydrogel reinforced with magnesium-doped bioactive glass fibers as a candidate dressing for antibacterial and antioxidant skin wound management.|https://dx.doi.org/10.3389/fbioe.2026.1952162
+Development and in silico evaluation of a pH/NIR dual-responsive CMC-gelatin hydrogel containing N, S-carbon dots for doxorubicin delivery.|https://dx.doi.org/10.1080/09205063.2026.2782838

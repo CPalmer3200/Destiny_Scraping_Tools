@@ -58,3 +58,7 @@ From Diagnosis to Limb Salvage: Advances in the Management of Complex Limb Infec
 A Methodological Framework for Identifying Coronavirus Disease Host Genes Using Viral Targets and Ensemble Machine Learning.|https://dx.doi.org/10.3791/71780
 The Outcome of First-Ray Amputation in Neuropathic Diabetic Patients: A Retrospective Study.|https://dx.doi.org/10.1055/s-0046-1830064
 [The Outcome of First-Ray Amputation in Neuropathic Diabetic Patients: A Retrospective Study].|https://dx.doi.org/10.1055/s-0046-1830065
+Explainable, Multimodal Wound Infection Classification from Images Augmented with Generated Captions.|https://dx.doi.org/10.1145/3793535
+Successful Long-Term Limb Salvage of a Diabetic Foot with Osteomyelitis through Conservative Debridement and Free Flap Coverage: A 10-Year Follow-Up.|https://dx.doi.org/10.1055/a-3011-1519
+Topical Application of Acemannan-Enriched Microemulsion in the Treatment of Severe Diabetic Foot Ulcer: A Case Report.|https://dx.doi.org/10.1002/ccr3.74220
+Clinical outcomes of artificial dermis-assisted skin grafting for diabetic foot gangrene stump reconstruction: A case series.|https://dx.doi.org/10.1177/2050313X261518462
