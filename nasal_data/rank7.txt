@@ -13,3 +13,8 @@ Microenvironment-Responsive Nanocomposite Bone Cement Enables Spatiotemporally P
 Rapid mecA enzyme-linked oligonucleotide assay for methicillin-resistant Staphylococcus aureus diagnosis using non-contact alternating current electric-field mixing.|https://dx.doi.org/10.1016/j.diagmicrobio.2026.117861
 Surgical Management of Cervical Facet Joint Septic Arthritis.|https://dx.doi.org/10.31053/1853.0605.v83.n4.50750
 Biodegradable Temporizing Matrix: Infection Risk Factors and Management Strategies.|https://dx.doi.org/10.1093/jbcr/irag217
+Co-Resistance Networks and Bayesian Prediction of Antimicrobial Susceptibility in Surgical Wound and Pus Isolates: A Temporally Validated Study from North India.|https://dx.doi.org/10.1177/10962964261521506
+A Microenvironment-Responsive Nanoplatform Integrating Broad-Spectrum ROS Scavenging and pH-Triggered H2S Release for Diabetic Wound Infection Therapy.|https://dx.doi.org/10.1021/acsami.6c20970
+Systolic and Diastolic Mitral Regurgitation in Severe Aortic Regurgitation: A Case Report.|https://dx.doi.org/10.1155/cric/5419297
+Effect of probiotic and synbiotic supplementation on intestinal colonization with antimicrobial-resistant bacteria in people living with HIV: an exploratory sub-analysis of a double-blind randomized controlled trial.|https://dx.doi.org/10.3389/fmicb.2026.1954541
+Study of interleukin-17 as a candidate biomarker for periprosthetic joint infection after total knee arthroplasty.|https://dx.doi.org/10.3389/fimmu.2026.1866101

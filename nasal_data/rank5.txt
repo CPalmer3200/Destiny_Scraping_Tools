@@ -3,3 +3,6 @@ Synergistic effects of oncolytic virus oHSV2-IL7×CCL19 combined with NKG2D CAR-
 Necrotizing Soft Tissue Infection of the Breast With Isolation of Enterococcus avium: A Case Report.|https://dx.doi.org/10.7759/cureus.121667
 Correction of bilateral grade II inverted nipples with a modified disposable-syringe orthosis combined with surgical fixation: a case report.|https://dx.doi.org/10.1093/jscr/rjag1091
 Effect of Timing of Delay Procedures on Autologous Breast Reconstruction Outcomes: A 2005-2025 Multicenter Database Study.|https://dx.doi.org/10.1002/micr.70367
+Tuberculosis of the chest wall at a postoperative site in a treated case of breast carcinoma.|https://dx.doi.org/10.1136/bcr-2026-276606
+Immune-related adverse events and postoperative outcomes following neoadjuvant pembrolizumab-based therapy in triple-negative breast cancer: A real-world cohort study.|https://dx.doi.org/10.1371/journal.pone.0364581
+Kinesio Taping as an adjunct for resorption of a stable postoperative hematoma following prepectoral breast reconstruction: a case report.|https://dx.doi.org/10.1016/j.jpra.2026.11.024
