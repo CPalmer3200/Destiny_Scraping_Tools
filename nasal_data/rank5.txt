@@ -6,3 +6,5 @@ Effect of Timing of Delay Procedures on Autologous Breast Reconstruction Outcome
 Tuberculosis of the chest wall at a postoperative site in a treated case of breast carcinoma.|https://dx.doi.org/10.1136/bcr-2026-276606
 Immune-related adverse events and postoperative outcomes following neoadjuvant pembrolizumab-based therapy in triple-negative breast cancer: A real-world cohort study.|https://dx.doi.org/10.1371/journal.pone.0364581
 Kinesio Taping as an adjunct for resorption of a stable postoperative hematoma following prepectoral breast reconstruction: a case report.|https://dx.doi.org/10.1016/j.jpra.2026.11.024
+Predicting breast-cancer related lymphedema following axillary lymph node dissection: a systematic review of current prediction models.|https://dx.doi.org/10.3389/fonc.2026.1940105
+Younger Age is Associated With Donor-site Complications After Profunda Artery Perforator Flap Breast Reconstruction.|https://dx.doi.org/10.1097/GOX.0000000000008353
